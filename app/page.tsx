@@ -24,8 +24,8 @@ export const metadata = pageMetadata({
 export default function Home() {
   return (
     <>
-      <OfferTicker />
       <Hero />
+      <OfferTicker />
       <NewArrivals />
       <EmiSection />
       <FestiveHighlights />

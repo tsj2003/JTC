@@ -20,7 +20,7 @@ const pages = Object.values(hindiLandings);
 export default function HindiHomePage() {
   return (
     <article lang="hi" className="bg-brand-paper font-hindi text-brand-ink">
-      <header className="bg-brand-ink px-4 py-12 text-brand-cream sm:px-8">
+      <header className="bg-brand-ink px-4 py-8 text-brand-cream sm:px-8 sm:py-12">
         <div className="mx-auto max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-amber">
             {brand.nameHi} · दमोह
@@ -28,6 +28,17 @@ export default function HindiHomePage() {
           <h1 className="mt-3 font-display text-5xl leading-none sm:text-6xl">
             जुनेजा ट्रेडिंग कारपोरेशन, दमोह
           </h1>
+          <div className="mt-4 max-w-xl">
+            <a
+              href={brand.phoneHref}
+              className="inline-flex min-h-12 w-full items-center justify-center bg-brand-amber px-5 py-3 text-center font-bold text-brand-ink hover:bg-brand-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber sm:w-auto"
+            >
+              साउंड डेमो के लिए कॉल करें
+            </a>
+            <p className="mt-3 text-base text-brand-cream sm:text-lg">
+              खरीदने से पहले दुकान पर डीजे और पीए सिस्टम सुनें। किस मॉडल का डेमो मिलेगा, कॉल करके पूछें।
+            </p>
+          </div>
           <p className="mt-4 text-xl text-brand-amber">इलेक्ट्रॉनिक्स रिटेल और थोक · थोक विक्रेता</p>
           <p className="mt-4 text-xl text-brand-amber">{brand.slogan}</p>
           <p className="mt-4 max-w-2xl text-lg leading-8 text-brand-cream/85">

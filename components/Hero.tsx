@@ -23,26 +23,26 @@ const Hero = () => {
             <br />
             CORPORATION
           </h1>
+          <div className="max-w-xl">
+            <a
+              href={brand.phoneHref}
+              className="inline-flex min-h-12 w-full items-center justify-center bg-brand-amber px-5 py-3 text-center font-bold text-brand-ink hover:bg-brand-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber sm:w-auto"
+            >
+              Call to ask about a sound demo
+            </a>
+            <p className="mt-3 text-base text-brand-cream sm:text-lg">
+              Hear DJ and PA systems in store before you buy. Call ahead to check which models you can hear.
+            </p>
+          </div>
           <p className="text-lg font-semibold uppercase tracking-wide text-brand-amber sm:text-xl">
             Electronics Retail & Wholesale, Damoh
           </p>
           <p className="font-hindi text-xl text-brand-cream sm:text-2xl">{brand.nameHi}</p>
           <p className="font-hindi text-lg text-brand-cream/90">थोक विक्रेता · thok vikreta</p>
-          <p className="font-hindi text-lg text-brand-amber sm:text-xl">
-            {brand.financeHi}
-          </p>
-          <p className="font-display text-7xl font-semibold leading-[0.9] text-brand-amber max-md:text-6xl max-sm:text-5xl">
-            0%
-          </p>
-          <p className="font-display text-4xl font-semibold leading-[0.95] max-sm:text-3xl">
-            BAJAJ FINANCE · EASY EMI
-          </p>
           <p className="font-hindi text-lg text-brand-cream/90">{brand.tagline}</p>
           <p className="max-w-xl text-base text-brand-cream/80 sm:text-lg">
             Retail & Wholesale. One of the biggest wholesalers in Damoh.
-            Samsung, LG, Haier and more on the counter. Fridge, washing machine,
-            LED TV and AC on 0% Bajaj Finance. Shopkeepers and electricians can
-            call or{" "}
+            Samsung, LG, Haier and more on the counter. Shopkeepers and electricians can call or{" "}
             <a
               href={whatsappEnquiryHref(brand.phoneRaw, "wholesale rates")}
               target="_blank"

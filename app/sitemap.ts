@@ -7,7 +7,6 @@ import { SITE_URL } from "@/lib/seo";
 import { categoryMenuList } from "@/lib/utils";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   const paths = new Set<string>([
     "/",
     "/hi",
@@ -26,6 +25,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...paths].map((path) => ({
     url: path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`,
-    lastModified,
   }));
 }

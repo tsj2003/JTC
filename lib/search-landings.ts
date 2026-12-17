@@ -28,8 +28,9 @@ const geyserTerms = [
   "instant gyser", "storage gyser", "गीजर", "गीज़र", "गिजर", "वॉटर हीटर", "वाटर हीटर", "पानी का हीटर",
   "पानी गरम करने का हीटर", "पानी गर्म करने का हीटर", "इंस्टेंट गीजर", "इंस्टेंट गीज़र", "स्टोरेज गीजर", "स्टोरेज गीज़र",
 ];
+const winterProductTerms = [...roomHeaterTerms, ...immersionRodTerms, ...geyserTerms];
 const winterRepairTerms = [
-  ...winterApplianceTerms, ...roomHeaterTerms, ...immersionRodTerms, ...geyserTerms, "heater", "हीटर",
+  ...winterApplianceTerms, ...winterProductTerms, "heater", "हीटर",
 ];
 
 const targets: SearchTarget[] = [
@@ -241,6 +242,14 @@ const searchableTargets = indexTargets(targets);
 const searchableRepairTargets = indexTargets(repairTargets);
 const repairIntentTerms = ["repair", "repairs", "repairing", "reparing", "marammat", "रिपेयर", "रिपेयरिंग", "मरम्मत"];
 const winterRepairPhrases = winterRepairTerms.map((term) => ` ${normalize(term)} `);
+const winterProductPhrases = winterProductTerms.map((term) => ` ${normalize(term)} `);
+const winterHeatingSymptoms = [
+  "not heating",
+  "गरम नहीं कर रहा", "गरम नहीं कर रही", "गरम नहीं हो रहा", "गरम नहीं हो रही",
+  "गर्म नहीं कर रहा", "गर्म नहीं कर रही", "गर्म नहीं हो रहा", "गर्म नहीं हो रही",
+  "garam nahi kar raha", "garam nahi kar rahi", "garam nahi ho raha", "garam nahi ho rahi",
+  "garm nahi kar raha", "garm nahi kar rahi", "garm nahi ho raha", "garm nahi ho rahi",
+];
 const winterRepairIntents = [
   "fix", "fixing", "not working", "ठीक करना", "ठीक कराना", "ठीक करवाना", "ठीक कराने", "ठीक करवाने",
   "काम नहीं कर रहा", "काम नहीं कर रही", "theek karana", "thik karana",
@@ -248,7 +257,10 @@ const winterRepairIntents = [
 
 export function searchLandingPages(query: string, lang: "en" | "hi") {
   const phrase = ` ${normalize(query)} `;
-  const isRepairSearch = repairIntentTerms.some((term) => phrase.includes(` ${term} `)) ||
+  const isWinterHeatingFault =
+    winterHeatingSymptoms.some((term) => phrase.includes(` ${term} `)) &&
+    winterProductPhrases.some((term) => phrase.includes(term));
+  const isRepairSearch = isWinterHeatingFault || repairIntentTerms.some((term) => phrase.includes(` ${term} `)) ||
     (winterRepairIntents.some((term) => phrase.includes(` ${term} `)) &&
       winterRepairPhrases.some((term) => phrase.includes(term)));
   const candidates = isRepairSearch ? searchableRepairTargets : searchableTargets;
