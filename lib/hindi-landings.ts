@@ -463,13 +463,14 @@ const coreHindiLandings: Record<string, Landing> = {
     h1: "दमोह में सर्दियों के उपकरण",
     hindi: "रूम हीटर, इमर्शन रॉड और गीजर — घंटा घर, दमोह।",
     intro:
-      "जुनेजा ट्रेडिंग कारपोरेशन की दुकान शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास, दमोह में है। आने से पहले कॉल करके मौजूदा विकल्प पूछ लें।",
+      "जुनेजा ट्रेडिंग कारपोरेशन की दुकान शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास, दमोह में है। आने से पहले कॉल या WhatsApp करके मौजूदा विकल्प पूछ लें।",
     showOffers: false,
     showSharedFaqs: false,
     sections: [
       {
         id: "room-heaters",
         heading: "रूम हीटर",
+        enquiryName: "room heater models and wattage",
         paragraphs: [
           "बजाज रूम हीटर के बारे में पूछते समय कमरे का आकार बताएँ। अगर हीटर का प्रकार या वॉटेज पहले से तय है, तो कॉल पर वह भी बताएँ।",
         ],
@@ -478,6 +479,7 @@ const coreHindiLandings: Record<string, Landing> = {
       {
         id: "immersion-rods",
         heading: "इमर्शन रॉड",
+        enquiryName: "immersion rod options and wattage",
         paragraphs: [
           "इमर्शन रॉड वॉटर हीटर का वॉटेज पता हो तो कॉल पर बताएँ। पुरानी रॉड बदल रहे हैं तो उसका मॉडल और वॉटेज बताएँ या लेबल की फोटो साथ लाएँ।",
         ],
@@ -486,6 +488,7 @@ const coreHindiLandings: Record<string, Landing> = {
       {
         id: "geysers",
         heading: "गीजर",
+        enquiryName: "instant and storage geyser options",
         paragraphs: [
           "बजाज वॉटर हीटर (गीजर) के लिए बताएँ कि इंस्टेंट चाहिए या स्टोरेज वाला, कितने लीटर का चाहिए और कहाँ लगाना है। क्षमता तय नहीं है तो बताएं कि कितने लोग इस्तेमाल करेंगे।",
         ],

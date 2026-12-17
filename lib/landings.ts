@@ -7,6 +7,7 @@ import { withShopImage } from "@/lib/shop-photos";
 export type LandingSection = {
   id?: string;
   showVisitActions?: boolean;
+  enquiryName?: string;
   heading: string;
   paragraphs?: string[];
   items?: string[];
@@ -494,13 +495,14 @@ const coreLandings: Record<string, Landing> = {
     h1: "Winter appliances in Damoh",
     hindi: "रूम हीटर, इमर्शन रॉड और गीजर — घंटा घर, दमोह।",
     intro:
-      "Call ahead to ask about current options at Juneja Trading Corporation, Shop No. 6, Azad Market, near Ghanta Ghar in Damoh.",
+      "Call or message before you visit Juneja Trading Corporation, Shop No. 6, Azad Market, near Ghanta Ghar in Damoh, to check current options.",
     showOffers: false,
     showSharedFaqs: false,
     sections: [
       {
         id: "room-heaters",
         heading: "Room heaters",
+        enquiryName: "room heater models and wattage",
         paragraphs: [
           "When you ask about a Bajaj room heater, tell the shop the size of the room you want to heat. Mention the heater type or wattage if you know it.",
         ],
@@ -509,6 +511,7 @@ const coreLandings: Record<string, Landing> = {
       {
         id: "immersion-rods",
         heading: "Immersion rods",
+        enquiryName: "immersion rod options and wattage",
         paragraphs: [
           "For an immersion rod water heater, tell us the wattage you want if you know it. If you are replacing one, read out its model and wattage or bring a photo of the label.",
         ],
@@ -517,6 +520,7 @@ const coreLandings: Record<string, Landing> = {
       {
         id: "geysers",
         heading: "Water geysers",
+        enquiryName: "instant and storage geyser options",
         paragraphs: [
           "When you ask about a Bajaj water heater (geyser), say whether you want instant or storage, the capacity in litres if you know it, and where it needs to fit. If you are still choosing a capacity, say how many people will use it.",
         ],

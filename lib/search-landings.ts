@@ -7,6 +7,31 @@ type SearchTarget = {
   terms: string[];
 };
 
+const winterApplianceTerms = ["winter appliance", "winter appliances", "सर्दियों के उपकरण", "सर्दी का सामान"];
+const roomHeaterTerms = [
+  "bajaj room heater", "room heater", "room heaters", "room blower", "room blower heater",
+  "blower heater", "blower heaters", "fan heater", "fan heaters", "heater blower",
+  "रूम हीटर", "बजाज रूम हीटर", "कमरे का हीटर", "रूम ब्लोअर", "ब्लोअर हीटर", "हीटर ब्लोअर", "फैन हीटर",
+];
+const immersionRodTerms = [
+  "immersion rod", "immersion rods", "immersion heater", "immersion heater rod", "immersion water heater",
+  "immersion heating rod", "immersion rod water heater", "water heater immersion rod", "water heater with immersion rod",
+  "water heating rod", "water heating rods", "water heater rod", "water heater rods", "water heater heating rod",
+  "rod water heater", "heating rod", "heater rod", "hot water rod", "bucket water heater",
+  "इमर्शन रॉड", "इमर्शन राड", "इमर्शन हीटर", "पानी की रॉड", "पानी गरम करने की रॉड", "पानी गर्म करने की रॉड",
+  "पानी गरम करने की राड", "पानी गर्म करने की राड", "पानी गरम करने वाली रॉड", "पानी गर्म करने वाली रॉड",
+  "वॉटर हीटर रॉड", "वाटर हीटर रॉड", "water heater रॉड", "वॉटर हीटर rod",
+  "pani garam karne ki rod", "pani garm karne ki rod",
+];
+const geyserTerms = [
+  "geyser", "geysers", "gyser", "gysers", "water heater", "water heaters", "instant geyser", "storage geyser",
+  "instant gyser", "storage gyser", "गीजर", "गीज़र", "गिजर", "वॉटर हीटर", "वाटर हीटर", "पानी का हीटर",
+  "पानी गरम करने का हीटर", "पानी गर्म करने का हीटर", "इंस्टेंट गीजर", "इंस्टेंट गीज़र", "स्टोरेज गीजर", "स्टोरेज गीज़र",
+];
+const winterRepairTerms = [
+  ...winterApplianceTerms, ...roomHeaterTerms, ...immersionRodTerms, ...geyserTerms, "heater", "हीटर",
+];
+
 const targets: SearchTarget[] = [
   {
     slug: "dj-sound-system-damoh",
@@ -31,18 +56,22 @@ const targets: SearchTarget[] = [
   },
   {
     slug: "winter-appliances-damoh",
+    terms: winterApplianceTerms,
+  },
+  {
+    slug: "winter-appliances-damoh",
     sectionId: "room-heaters",
-    terms: ["bajaj room heater", "room heater", "room heaters", "रूम हीटर", "बजाज रूम हीटर"],
+    terms: roomHeaterTerms,
   },
   {
     slug: "winter-appliances-damoh",
     sectionId: "immersion-rods",
-    terms: ["immersion rod", "immersion rods", "immersion rod water heater", "इमर्शन रॉड", "पानी गरम करने की रॉड"],
+    terms: immersionRodTerms,
   },
   {
     slug: "winter-appliances-damoh",
     sectionId: "geysers",
-    terms: ["geyser", "geysers", "water heater", "गीजर", "गीज़र", "वॉटर हीटर"],
+    terms: geyserTerms,
   },
   {
     slug: "frp-fencing-rods-damoh",
@@ -190,10 +219,7 @@ const repairTargets: SearchTarget[] = [
   {
     slug: "repair-damoh",
     sectionId: "winter-appliance-repair",
-    terms: [
-      "room heater", "blower heater", "heater", "geyser", "water heater", "immersion rod",
-      "रूम हीटर", "ब्लोअर हीटर", "हीटर", "गीजर", "गीज़र", "वॉटर हीटर", "इमर्शन रॉड",
-    ],
+    terms: winterRepairTerms,
   },
 ];
 
@@ -214,10 +240,17 @@ function indexTargets(entries: SearchTarget[]) {
 const searchableTargets = indexTargets(targets);
 const searchableRepairTargets = indexTargets(repairTargets);
 const repairIntentTerms = ["repair", "repairs", "repairing", "reparing", "marammat", "रिपेयर", "रिपेयरिंग", "मरम्मत"];
+const winterRepairPhrases = winterRepairTerms.map((term) => ` ${normalize(term)} `);
+const winterRepairIntents = [
+  "fix", "fixing", "not working", "ठीक करना", "ठीक कराना", "ठीक करवाना", "ठीक कराने", "ठीक करवाने",
+  "काम नहीं कर रहा", "काम नहीं कर रही", "theek karana", "thik karana",
+];
 
 export function searchLandingPages(query: string, lang: "en" | "hi") {
   const phrase = ` ${normalize(query)} `;
-  const isRepairSearch = repairIntentTerms.some((term) => phrase.includes(` ${term} `));
+  const isRepairSearch = repairIntentTerms.some((term) => phrase.includes(` ${term} `)) ||
+    (winterRepairIntents.some((term) => phrase.includes(` ${term} `)) &&
+      winterRepairPhrases.some((term) => phrase.includes(term)));
   const candidates = isRepairSearch ? searchableRepairTargets : searchableTargets;
   const matches = candidates.map(({ terms, ...target }) => ({
     ...target,

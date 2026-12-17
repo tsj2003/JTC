@@ -278,7 +278,17 @@ const LandingPage = ({ page }: { page: Landing }) => {
                 ))}
               </ul>
             ) : null}
-            {section.showVisitActions ? <VisitActions lang={lang} /> : null}
+            {section.showVisitActions ? (
+              <VisitActions
+                lang={lang}
+                whatsappEnquiry={section.enquiryName ? {
+                  href: whatsappEnquiryHref(brand.phoneRaw, section.enquiryName),
+                  label: lang === "hi"
+                    ? `${section.heading} के लिए WhatsApp करें`
+                    : `Ask about ${section.heading.toLowerCase()} on WhatsApp`,
+                } : undefined}
+              />
+            ) : null}
           </section>
         ))}
         {page.links && page.links.length > 0 ? (
