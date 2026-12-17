@@ -18,7 +18,18 @@ const soundDemoSlugs = new Set([
   "dj-sound-system-damoh",
   "amplifier-damoh",
   "sound-home-theatre-damoh",
+  "sasta-speaker-damoh",
 ]);
+
+const soundDemoCopy = {
+  en: "Hear a system before you buy. Call ahead to check which models are available for an in-store demo.",
+  hi: "खरीदने से पहले दुकान पर सिस्टम सुनें। आने से पहले कॉल करके पूछें कि किन मॉडलों का डेमो मिल सकता है।",
+};
+
+const soundRepairCopy = {
+  en: "Bring your amplifier, speaker or DJ sound system to Shop No. 6, Azad Market, near Ghanta Ghar. Call ahead with the model number and describe the problem. Repair options and timing depend on the fault and available parts.",
+  hi: "एम्पलीफायर, स्पीकर या डीजे साउंड सिस्टम शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास लाएँ। आने से पहले कॉल करके मॉडल नंबर और खराबी बताएँ। रिपेयर का विकल्प और समय खराबी और पुर्ज़ों की उपलब्धता पर निर्भर हैं।",
+};
 
 const soundActionClass =
   "inline-flex min-h-12 items-center justify-center rounded-sm border px-5 py-3 text-base font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber";
@@ -70,6 +81,7 @@ function speakerProductsJsonLd(products: LandingProduct[]) {
 const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
   const showSoundDemo = soundDemoSlugs.has(page.slug);
+  const showSoundRepair = page.slug === "repair-damoh";
   const faqs = [...page.faqs, ...sharedFaqs(lang)];
   const hinglish = hinglishFaqsFor(page.slug);
   const visitHeading = lang === "hi" ? "दुकान पर आइए" : "Visit us";
@@ -148,12 +160,10 @@ const LandingPage = ({ page }: { page: Landing }) => {
             {page.hindi}
           </p>
           {page.intro ? <p className="mt-4 max-w-2xl text-lg text-brand-cream/85">{page.intro}</p> : null}
-          {showSoundDemo ? (
+          {showSoundDemo || showSoundRepair ? (
             <div className="mt-6 max-w-2xl">
               <p className="text-base text-brand-cream">
-                {lang === "hi"
-                  ? "खरीदने से पहले दुकान पर सिस्टम सुनें। आने से पहले कॉल करके पूछें कि किन मॉडलों का डेमो मिल सकता है।"
-                  : "Hear a system before you buy. Call ahead to check which models are available for an in-store demo."}
+                {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
               </p>
               <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <a

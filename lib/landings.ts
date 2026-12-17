@@ -227,13 +227,13 @@ const coreLandings: Record<string, Landing> = {
   "repair-damoh": {
     slug: "repair-damoh",
     path: "/repair-damoh",
-    title: "Electronics Repair Shop in Damoh | JTC Since 1960",
+    title: "Electronics & DJ Amplifier Repair in Damoh | Juneja Trading",
     description:
-      "Electronics repair shop in Damoh. On-the-spot repair of fans, mixers, irons, sound systems and lights at Juneja Trading Corporation, Ghanta Ghar, since 1960. Open Mon–Sun 10:00–22:00.",
-    h1: "On-the-spot repair in Damoh",
-    hindi: "हाथों-हाथ रिपेयरिंग — दमोह, घंटा घर।",
+      "DJ amplifier, speaker and electronics repair in Damoh. Bring your equipment to Juneja Trading Corporation near Ghanta Ghar. Open daily 10 AM–10 PM.",
+    h1: "Electronics and sound system repair in Damoh",
+    hindi: "दमोह में ऐम्प्लिफायर, स्पीकर और इलेक्ट्रॉनिक्स रिपेयर।",
     intro:
-      "Torch repair is the first job at this counter: rechargeable torches, kisan torches, solar torches, searchlights and emergency lights, fixed on the spot while you wait.",
+      "The repair counter handles amplifiers, speakers and DJ sound systems. Many small repairs, including rechargeable torches, can be done while you wait.",
     sections: [
       {
         heading: "What we offer",

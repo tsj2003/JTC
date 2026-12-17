@@ -283,6 +283,7 @@ export const localSeoPagesHi: Record<string, Landing> = {
     links: [
       { href: "/hi/sound-home-theatre-damoh", label: "दमोह में होम थिएटर" },
       { href: "/hi/amplifier-damoh", label: "दमोह में एम्पलीफायर" },
+      { href: "/hi/repair-damoh", label: "दमोह में डीजे साउंड सिस्टम रिपेयर" },
       { href: "/dj-sound-system-damoh", label: "This page in English" },
     ],
     faqs: [
@@ -320,6 +321,7 @@ export const localSeoPagesHi: Record<string, Landing> = {
     links: [
       { href: "/hi/sound-home-theatre-damoh", label: "दमोह में होम थिएटर" },
       { href: "/hi/dj-sound-system-damoh", label: "दमोह में डीजे साउंड" },
+      { href: "/hi/repair-damoh", label: "दमोह में एम्पलीफायर रिपेयर" },
       { href: "/amplifier-damoh", label: "This page in English" },
     ],
     faqs: [
