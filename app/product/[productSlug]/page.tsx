@@ -207,12 +207,12 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
             ) : null}
             <p className="text-brand-copper font-semibold">{brand.finance}</p>
             <EmiBadge />
-            {soundEnquiryOnly ? null : (
+            {price !== null ? (
               <>
                 <StockAvailabillity stock={94} inStock={product.inStock} />
-                <SingleProductDynamicFields product={product} />
+                <SingleProductDynamicFields product={{ ...product, price }} />
               </>
-            )}
+            ) : null}
             <a href={brand.phoneHref} className="font-semibold text-brand-copper">
               Call {brand.phone}
             </a>
