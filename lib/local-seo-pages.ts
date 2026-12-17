@@ -640,7 +640,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/jhatka-machine-damoh",
     title: "Jhatka Machine in Damoh | JTC Since 1960",
     description:
-      "Jhatka machine in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar and electric fence energizers to protect crops from neelgai and animals. Types, voltage, solar models, installation help and repair. Call for today's price. Open Mon–Sun 10:00–22:00.",
+      "Jhatka machines and FRP fencing rods in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar and electric fence energizers to protect crops from neelgai and animals. Types, voltage, solar models, installation help and repair. Call for today's price. Open Mon–Sun 10:00–22:00.",
     h1: "Jhatka machine in Damoh",
     hindi: "दमोह में झटका मशीन — नीलगाय और जानवरों से खेत की सुरक्षा।",
     intro:
@@ -651,6 +651,12 @@ export const localSeoPages: Record<string, Landing> = {
         paragraphs: [
           "A jhatka machine sends a short pulse down a fence wire. The pulse is what turns animals back. It is not a steady current sitting on the wire. Farmers around Damoh ask for one when neelgai, stray cattle or other animals are entering the crop at night.",
           "Two kinds sit on this counter. An electric energizer runs from a mains point near the fence. A solar energizer carries a panel and a battery, so the fence keeps pulsing where there is no line, or where the line drops in the evening. Some units are battery-only. Say which power you actually have at the field, and the shop will show the matching type from current stock.",
+        ],
+      },
+      {
+        heading: "FRP fencing rods for jhatka machines",
+        paragraphs: [
+          `Juneja Trading Corporation sells fibre-reinforced plastic (FRP) rods, also called FRP sticks, for farm fencing used with a jhatka machine. Call ${phone} before visiting the Damoh shop to check available lengths, diameters and stock.`,
         ],
       },
       {
@@ -689,6 +695,10 @@ export const localSeoPages: Record<string, Landing> = {
         question: "Where can I buy a jhatka machine in Damoh?",
         answer:
           "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Solar and electric fence energizers for crop protection. Open every day 10:00 AM to 10:00 PM.",
+      },
+      {
+        question: "Where can I buy FRP sticks for jhatka machine fencing in Damoh?",
+        answer: `Ask for FRP fencing rods at Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar. Call ${phone} to confirm the size you need and current stock.`,
       },
       {
         question: "Should I take a solar or an electric jhatka machine?",

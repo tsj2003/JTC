@@ -300,12 +300,12 @@ const LandingPage = ({ page }: { page: Landing }) => {
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <WhatsAppGroupButton />
             <a
-              href={brand.mapsUrl}
+              href={brand.directionsUrl}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-12 items-center justify-center border border-brand-ink px-5 py-3 text-sm font-bold"
             >
-              {lang === "hi" ? "Google Maps पर खोलें" : "Open in Google Maps"}
+              {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
             </a>
             <ReviewButton />
           </div>

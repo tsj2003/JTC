@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_Devanagari, Source_Sans_3, Teko } from "next/font/google";
+import "./fonts.css";
 import "./globals.css";
 import SessionProvider from "@/utils/SessionProvider";
 import Header from "@/components/Header";
@@ -7,26 +7,6 @@ import Footer from "@/components/Footer";
 import Providers from "@/Providers";
 import SessionTimeoutWrapper from "@/components/SessionTimeoutWrapper";
 import { storeJsonLd, SITE_URL, homeDescription, homeTitle, pageMetadata } from "@/lib/seo";
-
-const display = Teko({
-  subsets: ["latin"],
-  variable: "--font-display",
-  weight: ["600", "700"],
-});
-
-const body = Source_Sans_3({
-  subsets: ["latin"],
-  variable: "--font-body",
-  weight: ["400", "600", "700"],
-  display: "optional",
-});
-
-const hindi = Noto_Sans_Devanagari({
-  subsets: ["devanagari"],
-  variable: "--font-hindi",
-  weight: ["600"],
-  display: "optional",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -61,7 +41,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-theme="light">
-      <body className={`${display.variable} ${body.variable} ${hindi.variable} font-sans bg-brand-paper text-brand-ink antialiased`}>
+      <head>
+        <link rel="preload" href="/fonts/teko-v23-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/sourcesans3-v20-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/notosansdevanagari-v33-devanagari.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
+      <body className="font-sans bg-brand-paper text-brand-ink antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(storeJsonLd).replace(/</g, "\\u003c") }}

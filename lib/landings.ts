@@ -164,10 +164,18 @@ const coreLandings: Record<string, Landing> = {
     slug: "electricals-damoh",
     path: "/electricals-damoh",
     title: `Electrical Shop in Damoh | ${ceilingFansHeading} | ${festiveHeading} | JTC Since 1960`,
-    description: `Electrical shop in Damoh. ${ceilingFansHeading}. ${festiveHeading}. ${festiveItemsHeading}. Wires, switches, MCBs, fans and LED bulbs at Juneja Trading Corporation, Ghanta Ghar, since 1960.`,
+    description:
+      "Shop for wires, switches, fans, LED bulbs, room heaters, immersion rods and geysers at Juneja Trading Corporation near Ghanta Ghar, Damoh.",
     h1: "Electrical goods in Damoh",
     hindi: "वायर, स्विच, पंखे, एलईडी लाइट — दमोह की इलेक्ट्रिकल दुकान।",
     sections: [
+      {
+        heading: "Room heaters, immersion rods and geysers",
+        paragraphs: [
+          "Shopping for winter appliances? For a room heater, tell us the size of the room. For an immersion rod, mention the wattage you want if you know it. For a geyser, tell us how many people will use it and where it will go so we can suggest a capacity.",
+          `Call ${brand.phone} to check today's options before visiting Shop No. 6, Azad Market, Ghanta Ghar, Damoh.`,
+        ],
+      },
       {
         heading: ceilingFansHeading,
         paragraphs: [
@@ -200,7 +208,6 @@ const coreLandings: Record<string, Landing> = {
           "Ceiling, table, pedestal and rechargeable fans (Atomberg, Orient, Crompton, Havells, Usha and others)",
           "LED bulbs, battens and street lights (Philips, Surya, Havells and others)",
           "RR Lighting Avidite Neo 9W high beam LED bulb, B22, 1 star. Wholesale rates are available.",
-          "Water heaters, immersion rods and room heaters",
           "Bulk orders for contractors and electricians",
         ],
       },
@@ -410,6 +417,9 @@ const coreLandings: Record<string, Landing> = {
         answer:
           "Refrigerators, washing machines, air conditioners and kitchen appliances. Confirm the model at the counter.",
       },
+    ],
+    links: [
+      { href: "/electricals-damoh", label: "Room heaters, immersion rods and geysers in Damoh" },
     ],
   },
 };
