@@ -190,6 +190,7 @@ const coreHindiLandings: Record<string, Landing> = {
     slug: "repair-damoh",
     path: "/hi/repair-damoh",
     lang: "hi",
+    showOffers: false,
     title: "दमोह में इलेक्ट्रॉनिक्स और डीजे ऐम्प्लिफायर रिपेयर | जुनेजा ट्रेडिंग",
     description:
       "दमोह में डीजे ऐम्प्लिफायर, स्पीकर और इलेक्ट्रॉनिक्स रिपेयर। जुनेजा ट्रेडिंग कारपोरेशन, घंटा घर, आज़ाद मार्केट। हर दिन सुबह 10 बजे से रात 10 बजे तक।",

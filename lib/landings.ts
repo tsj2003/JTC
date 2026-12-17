@@ -233,6 +233,7 @@ const coreLandings: Record<string, Landing> = {
   "repair-damoh": {
     slug: "repair-damoh",
     path: "/repair-damoh",
+    showOffers: false,
     title: "Electronics & DJ Amplifier Repair in Damoh | Juneja Trading",
     description:
       "DJ amplifier, speaker and electronics repair in Damoh. Bring your equipment to Juneja Trading Corporation near Ghanta Ghar. Open daily 10 AM–10 PM.",
