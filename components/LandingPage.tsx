@@ -34,6 +34,26 @@ const soundRepairCopy = {
 const soundActionClass =
   "inline-flex min-h-12 items-center justify-center rounded-sm border px-5 py-3 text-base font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber";
 
+function VisitActions({ lang, darkBackground = false }: { lang: "en" | "hi"; darkBackground?: boolean }) {
+  const directionsClass = darkBackground
+    ? "border-brand-cream text-brand-cream hover:bg-brand-cream hover:text-brand-ink"
+    : "border-brand-ink text-brand-ink hover:bg-brand-ink hover:text-white";
+
+  return (
+    <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+      <a
+        href={brand.phoneHref}
+        className={`${soundActionClass} border-brand-amber bg-brand-amber text-brand-ink hover:border-brand-copper hover:bg-brand-cream`}
+      >
+        {lang === "hi" ? "कॉल करें" : "Call"} {brand.phone}
+      </a>
+      <a href={brand.directionsUrl} className={`${soundActionClass} ${directionsClass}`}>
+        {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
+      </a>
+    </div>
+  );
+}
+
 function speakerProductsJsonLd(products: LandingProduct[]) {
   return {
     "@context": "https://schema.org",
@@ -165,20 +185,7 @@ const LandingPage = ({ page }: { page: Landing }) => {
               <p className="text-base text-brand-cream">
                 {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
               </p>
-              <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <a
-                  href={brand.phoneHref}
-                  className={`${soundActionClass} border-brand-amber bg-brand-amber text-brand-ink hover:border-brand-cream hover:bg-brand-cream`}
-                >
-                  {lang === "hi" ? "कॉल करें" : "Call"} {brand.phone}
-                </a>
-                <a
-                  href={brand.directionsUrl}
-                  className={`${soundActionClass} border-brand-cream text-brand-cream hover:bg-brand-cream hover:text-brand-ink`}
-                >
-                  {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
-                </a>
-              </div>
+              <VisitActions lang={lang} darkBackground />
             </div>
           ) : null}
         </div>
@@ -272,6 +279,7 @@ const LandingPage = ({ page }: { page: Landing }) => {
                 ))}
               </ul>
             ) : null}
+            {section.showVisitActions ? <VisitActions lang={lang} /> : null}
           </section>
         ))}
         {page.links && page.links.length > 0 ? (
