@@ -84,6 +84,8 @@ const LandingPage = ({ page }: { page: Landing }) => {
     showRepairVisit ||
     showSoundDemo ||
     page.slug === "electricals-damoh" ||
+    page.slug === "kisan-agri-damoh" ||
+    page.slug === "jhatka-machine-damoh" ||
     page.slug === "frp-fencing-rods-damoh" ||
     page.slug === "winter-appliances-damoh";
   const faqs = page.showSharedFaqs === false ? page.faqs : [...page.faqs, ...sharedFaqs(lang)];

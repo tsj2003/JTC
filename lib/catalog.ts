@@ -213,7 +213,9 @@ export function featuredCatalog() {
 export function searchCatalog(query: string) {
   const q = query.trim().toLowerCase();
   if (!q) return localCatalog;
+  const isCopperWireSearch = q === "copper wire";
   return localCatalog.filter((product) => {
+    if (isCopperWireSearch && product.category?.name === "festive-lights") return false;
     const haystack = [
       product.title,
       product.manufacturer,

@@ -134,16 +134,34 @@ const coreLandings: Record<string, Landing> = {
       "Pumps and motors are on this page. Long-range rechargeable kisan torches and solar or electric jhatka machines (fence energizers) have their own pages, linked below.",
     sections: [
       {
-        heading: "What we offer",
+        id: "farm-pumps",
+        showVisitActions: true,
+        heading: "Farm pumps and motors",
+        paragraphs: [
+          "Tell us where the water comes from, such as a borewell, well or tank, and what power is available there. If you’re comparing or replacing a pump, bring its model number or a photo of its label.",
+        ],
         items: [
           "Submersible pumps (e.g. Indo submersible pump) and monoblock pumps",
           "Motors, starters and panel accessories (confirm with shop)",
           "Submersible cable and pipe fittings (confirm with shop)",
-          "Battery and manual sprayers (confirm with shop)",
           "Solar pumps and solar DC options",
+          "Pump and motor repair",
+        ],
+      },
+      {
+        id: "farm-sprayers",
+        showVisitActions: true,
+        heading: "Farm sprayers",
+        paragraphs: [
+          "Tell us the sprayer type and tank capacity you need. If you’re replacing a sprayer, bring a photo of its label for comparison.",
+        ],
+        items: ["Battery and manual sprayers (confirm with shop)"],
+      },
+      {
+        heading: "Other farm products",
+        items: [
           "Long-range rechargeable kisan torches for night field work, including the Globeam Noori kisan solar torch",
           "Solar and electric jhatka machines to keep neelgai and other animals out of the crop",
-          "Pump and motor repair",
         ],
       },
     ],
@@ -176,7 +194,12 @@ const coreLandings: Record<string, Landing> = {
     intro: `Electricians, shopkeepers and homeowners can shop retail or wholesale at ${brand.streetAddress}. Call ahead to check the size or rating you need.`,
     sections: [
       {
+        id: "wires-switches-mcbs",
+        showVisitActions: true,
         heading: "Wires, switches, MCBs and LED lighting",
+        paragraphs: [
+          "Bring your electrical parts list or a photo of the label on the part you need to match. Include the wire size or the rating on the switch or MCB if you know it, so we can compare options at the counter.",
+        ],
         items: [
           "House wires and cables (Finolex, RR Kabel and others; confirm stock)",
           "Switches, sockets, MCBs, extension boards",

@@ -76,9 +76,32 @@ const targets: SearchTarget[] = [
   {
     slug: "electricals-damoh",
     terms: [
-      "electrical", "electricals", "electrical supplies", "electrical shop", "house wire",
-      "switches", "sockets", "mcb", "extension board", "led lighting",
-      "इलेक्ट्रिकल", "इलेक्ट्रिकल सामान", "बिजली का सामान", "वायर", "स्विच", "सॉकेट", "एमसीबी",
+      "electrical", "electricals", "electrical supplies", "electrical shop", "led lighting",
+      "इलेक्ट्रिकल", "इलेक्ट्रिकल सामान", "बिजली का सामान",
+    ],
+  },
+  {
+    slug: "electricals-damoh",
+    sectionId: "wires-switches-mcbs",
+    terms: [
+      "wire", "wires", "cable", "cables", "wire and cable", "wires and cables", "house wire", "house wires",
+      "house wiring", "copper wire", "copper wires", "copper cable", "electrical wire", "electrical cable",
+      "finolex wire", "finolex wires", "finolex cable", "rr kabel", "rr kabel wire", "rr kabel cable",
+      "switch", "switches", "electrical switch", "electrical switches", "socket", "sockets",
+      "electrical socket", "electrical sockets", "mcb", "mcbs", "electrical mcb", "electrical mcbs",
+      "extension board", "extension boards",
+      "वायर", "तार", "केबल", "बिजली का तार", "बिजली के तार", "तांबे का तार", "ताँबे का तार",
+      "फिनोलेक्स वायर", "फिनोलेक्स तार", "आरआर केबल", "आर आर केबल", "स्विच", "सॉकेट", "एमसीबी", "एम सी बी",
+      "एक्सटेंशन बोर्ड",
+    ],
+  },
+  {
+    slug: "diwali-lights-damoh",
+    terms: [
+      "copper fairy lights", "copper wire light", "copper wire lights", "copper wire led light", "copper wire led lights",
+      "copper wire lighting", "copper wire fairy light", "copper wire fairy lights", "copper wire string lights",
+      "fairy lights copper wire", "string lights copper wire", "led lights copper wire",
+      "कॉपर वायर फेयरी लाइट", "कॉपर वायर एलईडी लाइट", "कॉपर वायर वाली झालर", "तांबे के तार की झालर",
     ],
   },
   {
@@ -94,7 +117,26 @@ const targets: SearchTarget[] = [
   },
   {
     slug: "kisan-agri-damoh",
-    terms: ["farm products", "agriculture", "kisan pump", "submersible pump", "monoblock pump", "sprayer", "किसान उत्पाद", "सबमर्सिबल पंप", "स्प्रेयर", "कृषि"],
+    terms: ["farm products", "agriculture", "किसान उत्पाद", "कृषि"],
+  },
+  {
+    slug: "kisan-agri-damoh",
+    sectionId: "farm-pumps",
+    terms: [
+      "pump", "pumps", "farm pump", "water pump", "kisan pump", "borewell pump", "submersible pump",
+      "monoblock pump", "solar pump", "pump motor", "motor", "motors", "water motor", "submersible cable",
+      "पंप", "पम्प", "पानी का पंप", "पानी का पम्प", "पानी की मोटर", "मोटर", "सबमर्सिबल पंप",
+      "सबमर्सिबल पम्प", "मोनोब्लॉक पंप", "सोलर पंप", "सबमर्सिबल केबल",
+    ],
+  },
+  {
+    slug: "kisan-agri-damoh",
+    sectionId: "farm-sprayers",
+    terms: [
+      "sprayer", "sprayers", "farm sprayer", "agricultural sprayer", "agricultural sprayers", "agriculture sprayer",
+      "battery sprayer", "manual sprayer", "hand sprayer", "spray pump", "sprayer pump", "battery spray pump", "स्प्रेयर", "स्प्रे पंप",
+      "स्प्रे पम्प", "बैटरी स्प्रेयर", "बैटरी स्प्रे पंप", "हैंड स्प्रेयर", "दवा छिड़कने की मशीन",
+    ],
   },
   {
     slug: "wholesale-electronics-damoh",
@@ -185,7 +227,7 @@ export function searchLandingPages(query: string, lang: "en" | "hi") {
   const bestMatches = matches.filter(({ score }) => score > 0 && score === highestScore);
   if (isRepairSearch && !bestMatches.length) bestMatches.push({ slug: "repair-damoh", score: 0 });
 
-  return bestMatches.flatMap(({ slug, sectionId }) => {
+  const links = bestMatches.flatMap(({ slug, sectionId }) => {
     const page = (lang === "hi" ? hindiLandings[slug] : undefined) ?? landings[slug];
     if (!page) return [];
     const section = page.sections.find(({ id }) => id && id === sectionId);
@@ -195,4 +237,5 @@ export function searchLandingPages(query: string, lang: "en" | "hi") {
       lang: page.lang ?? "en",
     }];
   });
+  return [...new Map(links.map((link) => [link.href, link])).values()];
 }
