@@ -11,6 +11,7 @@ export type LandingSection = {
   heading: string;
   paragraphs?: string[];
   items?: string[];
+  link?: LandingLink;
 };
 
 export type LandingFaq = {
@@ -197,6 +198,10 @@ const coreLandings: Record<string, Landing> = {
       {
         id: "wires-switches-mcbs",
         showVisitActions: true,
+        link: {
+          href: "/product/jbb-16-amp-power-house",
+          label: "See the JBB 16 Amp Power House extension cord",
+        },
         heading: "Wires, switches, MCBs and LED lighting",
         paragraphs: [
           "Bring your electrical parts list or a photo of the label on the part you need to match. Include the wire size or the rating on the switch or MCB if you know it, so we can compare options at the counter.",

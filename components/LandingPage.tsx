@@ -297,6 +297,14 @@ const LandingPage = ({ page }: { page: Landing }) => {
                 } : undefined}
               />
             ) : null}
+            {section.link ? (
+              <Link
+                href={section.link.href}
+                className="mt-3 inline-flex min-h-11 items-center font-semibold text-brand-copper underline-offset-4 hover:underline"
+              >
+                {section.link.label}
+              </Link>
+            ) : null}
           </section>
         ))}
         {page.links && page.links.length > 0 ? (

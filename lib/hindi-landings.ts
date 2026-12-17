@@ -153,6 +153,10 @@ const coreHindiLandings: Record<string, Landing> = {
       {
         id: "wires-switches-mcbs",
         showVisitActions: true,
+        link: {
+          href: "/product/jbb-16-amp-power-house",
+          label: "JBB 16 एम्पियर पावर हाउस एक्सटेंशन कॉर्ड देखें",
+        },
         heading: "वायर, स्विच, एमसीबी और एलईडी लाइट",
         paragraphs: [
           "सामान की सूची या जिस पार्ट जैसा सामान चाहिए, उसके लेबल की फोटो साथ लाएँ। वायर का साइज़ या स्विच और एमसीबी की रेटिंग पता हो तो वह भी बताएँ, ताकि काउंटर पर विकल्पों की तुलना कर सकें।",
