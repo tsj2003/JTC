@@ -166,7 +166,11 @@ export const storeJsonLd = {
     "@type": "City",
     name,
   })),
-  sameAs: [brand.whatsappGroupUrl, brand.mapsUrl],
+  sameAs: [
+    brand.mapsUrl,
+    "https://www.facebook.com/people/Juneja-Trading-Corporation/100064161903956/",
+    "https://www.instagram.com/jtc_damoh/",
+  ],
   makesOffer: {
     "@type": "Offer",
     itemOffered: {
@@ -181,4 +185,13 @@ export const storeJsonLd = {
       },
     },
   },
+};
+
+export const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${storeJsonLd.url}#website`,
+  name: storeJsonLd.name,
+  url: storeJsonLd.url,
+  publisher: { "@id": storeJsonLd["@id"] },
 };

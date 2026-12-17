@@ -13,7 +13,7 @@ import NewArrivals from "@/components/NewArrivals";
 import VisitBlock from "@/components/VisitBlock";
 import FaqList from "@/components/FaqList";
 import { sharedFaqs } from "@/lib/faqs";
-import { homeDescription, homeTitle, pageMetadata } from "@/lib/seo";
+import { homeDescription, homeTitle, pageMetadata, websiteJsonLd } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: homeTitle,
@@ -24,6 +24,10 @@ export const metadata = pageMetadata({
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd).replace(/</g, "\\u003c") }}
+      />
       <Hero />
       <OfferTicker />
       <NewArrivals />
