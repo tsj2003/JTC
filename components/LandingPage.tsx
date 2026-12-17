@@ -11,6 +11,7 @@ import HinglishFaq from "./HinglishFaq";
 import { hinglishFaqsFor } from "@/lib/hinglish-faqs";
 import OfferBadges from "./OfferBadges";
 import ReviewButton from "./ReviewButton";
+import VisitActions from "./VisitActions";
 import WhatsAppGroupButton from "./WhatsAppGroupButton";
 import { categoryOfferLine } from "@/lib/offer-copy";
 
@@ -30,29 +31,6 @@ const soundRepairCopy = {
   en: "Bring your amplifier, speaker or DJ sound system to Shop No. 6, Azad Market, near Ghanta Ghar. Call ahead with the model number and describe the problem. Repair options and timing depend on the fault and available parts.",
   hi: "एम्पलीफायर, स्पीकर या डीजे साउंड सिस्टम शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास लाएँ। आने से पहले कॉल करके मॉडल नंबर और खराबी बताएँ। रिपेयर का विकल्प और समय खराबी और पुर्ज़ों की उपलब्धता पर निर्भर हैं।",
 };
-
-const soundActionClass =
-  "inline-flex min-h-12 items-center justify-center rounded-sm border px-5 py-3 text-base font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber";
-
-function VisitActions({ lang, darkBackground = false }: { lang: "en" | "hi"; darkBackground?: boolean }) {
-  const directionsClass = darkBackground
-    ? "border-brand-cream text-brand-cream hover:bg-brand-cream hover:text-brand-ink"
-    : "border-brand-ink text-brand-ink hover:bg-brand-ink hover:text-white";
-
-  return (
-    <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-      <a
-        href={brand.phoneHref}
-        className={`${soundActionClass} border-brand-amber bg-brand-amber text-brand-ink hover:border-brand-copper hover:bg-brand-cream`}
-      >
-        {lang === "hi" ? "कॉल करें" : "Call"} {brand.phone}
-      </a>
-      <a href={brand.directionsUrl} className={`${soundActionClass} ${directionsClass}`}>
-        {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
-      </a>
-    </div>
-  );
-}
 
 function speakerProductsJsonLd(products: LandingProduct[]) {
   return {
