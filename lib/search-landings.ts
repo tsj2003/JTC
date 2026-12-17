@@ -185,8 +185,10 @@ const targets: SearchTarget[] = [
   {
     slug: "wholesale-electronics-damoh",
     terms: [
-      "electronics store", "electronics shop", "electronics showroom", "wholesale electronics", "electronics wholesale",
+      "electronics store", "electronics shop", "electronics showroom",
+      "electronic store", "electronic shop", "electronic showroom", "wholesale electronics", "electronics wholesale",
       "इलेक्ट्रॉनिक्स की दुकान", "इलेक्ट्रॉनिक्स दुकान", "इलेक्ट्रॉनिक्स स्टोर", "इलेक्ट्रॉनिक्स शोरूम",
+      "इलेक्ट्रॉनिक की दुकान", "इलेक्ट्रॉनिक दुकान", "इलेक्ट्रॉनिक स्टोर", "इलेक्ट्रॉनिक शोरूम", "इलेक्ट्रॉनिक सामान की दुकान",
       "इलेक्ट्रॉनिक्स थोक", "थोक इलेक्ट्रॉनिक्स",
     ],
   },
