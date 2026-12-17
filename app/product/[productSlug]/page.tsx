@@ -109,6 +109,13 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
   const imageAlt = product.imageAlt || `${product.title}, Damoh`;
   const price = publishedPrice(product);
   const showSoundDemo = product.categoryId === "sound-pa" || product.categoryId === "sound-speakers";
+  const soundEnquiryOnly = showSoundDemo && price === null;
+  const faq = soundEnquiryOnly
+    ? {
+        question: `How can I check availability for ${product.title}?`,
+        answer: `Call ${brand.phone} to confirm current availability and price before visiting our Ghanta Ghar shop in Damoh.`,
+      }
+    : productSastaFaq(product);
 
   return (
     <div className="bg-white">
@@ -186,7 +193,9 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
                   <a href={brand.phoneHref} className="font-semibold text-brand-copper hover:underline">
                     Call ahead
                   </a>{" "}
-                  to ask about an in-store demo at our Damoh shop.
+                  {soundEnquiryOnly
+                    ? "to confirm availability and ask about an in-store demo at our Damoh shop."
+                    : "to ask about an in-store demo at our Damoh shop."}
                 </p>
                 <a
                   href={brand.directionsUrl}
@@ -198,8 +207,12 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
             ) : null}
             <p className="text-brand-copper font-semibold">{brand.finance}</p>
             <EmiBadge />
-            <StockAvailabillity stock={94} inStock={product?.inStock} />
-            <SingleProductDynamicFields product={product} />
+            {soundEnquiryOnly ? null : (
+              <>
+                <StockAvailabillity stock={94} inStock={product.inStock} />
+                <SingleProductDynamicFields product={product} />
+              </>
+            )}
             <a href={brand.phoneHref} className="font-semibold text-brand-copper">
               Call {brand.phone}
             </a>
@@ -212,8 +225,17 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
           </div>
         </div>
         <div className="py-12">
-          <ProductTabs product={product} />
-          <FaqList faqs={[productSastaFaq(product)]} heading="FAQ" className="mt-12" />
+          <ProductTabs
+            product={{
+              description: product.description,
+              title: product.title,
+              manufacturer: product.manufacturer,
+              categoryLabel: product.categoryLabel,
+              category: product.category,
+              colors: product.colors,
+            }}
+          />
+          <FaqList faqs={[faq]} heading="FAQ" className="mt-12" />
         </div>
       </div>
     </div>

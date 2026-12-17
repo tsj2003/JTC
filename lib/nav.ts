@@ -1,9 +1,11 @@
 export const categoryLinks = [
-  { name: "Wholesale", href: "/wholesale-electronics-damoh" },
-  { name: "Home theatre", href: "/sound-home-theatre-damoh" },
-  { name: "Sasta speaker", href: "/sasta-speaker-damoh" },
   { name: "DJ sound", href: "/dj-sound-system-damoh" },
   { name: "Amplifiers", href: "/amplifier-damoh" },
+  { name: "Home theatre", href: "/sound-home-theatre-damoh" },
+  { name: "Sasta speaker", href: "/sasta-speaker-damoh" },
+  { name: "Electronics repair", href: "/repair-damoh" },
+  { name: "Electrical supplies", href: "/electricals-damoh" },
+  { name: "Wholesale", href: "/wholesale-electronics-damoh" },
   { name: "LED TV", href: "/led-tv-damoh" },
   { name: "TV on EMI", href: "/tv-on-emi-damoh" },
   { name: "Appliances", href: "/appliances-damoh" },
@@ -16,9 +18,7 @@ export const categoryLinks = [
   { name: "Kisan & agri", href: "/kisan-agri-damoh" },
   { name: "Kisan torch", href: "/kisan-torch-damoh" },
   { name: "Jhatka machine", href: "/jhatka-machine-damoh" },
-  { name: "Electricals", href: "/electricals-damoh" },
   { name: "Torch repair", href: "/torch-repair-damoh" },
-  { name: "Repair", href: "/repair-damoh" },
 ] as const;
 
 export const brandLinks = [

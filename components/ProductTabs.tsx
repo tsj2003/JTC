@@ -4,7 +4,7 @@
 // Developer: Aleksandar Kuzmanovic
 // Version: 1.0
 // Component call: <ProductTabs product={product} />
-// Input parameters: { product: Product }
+// Input parameters: product description and display fields
 // Output: Single product tabs containing product description, main product info and reviews
 // *********************
 
@@ -15,7 +15,9 @@ import { formatCategoryName } from "@/utils/categoryFormating";
 import { productOfferSentence } from "@/lib/offer-copy";
 import { sanitize, sanitizeHtml } from "@/lib/sanitize";
 
-const ProductTabs = ({ product }: { product: Product }) => {
+type ProductDetails = Pick<Product, "description" | "title" | "manufacturer" | "categoryLabel" | "category" | "colors">;
+
+const ProductTabs = ({ product }: { product: ProductDetails }) => {
   const [currentProductTab, setCurrentProductTab] = useState<number>(0);
 
   return (
