@@ -4,10 +4,10 @@ import Link from "next/link";
 import React from "react";
 
 const featured = [
+  { src: "/products/ahuja-pa-sound-system-damoh.jpg", label: "DJ and PA sound", href: "/dj-sound-system-damoh" },
   { src: "/products/samsung-led-tv-damoh.jpg", label: "LED TV", href: "/shop/led-tv" },
   { src: "/products/refrigerator-damoh.jpg", label: "Fridge", href: "/shop/fridge" },
   { src: "/products/haier-washing-machine-damoh.jpg", label: "Washing machine", href: "/shop/washing-machine" },
-  { src: "/products/ahuja-pa-sound-system-damoh.jpg", label: "Sound", href: "/shop/sound-pa" },
 ];
 
 const Hero = () => {
@@ -65,12 +65,12 @@ const Hero = () => {
               CALL {brand.phoneRaw}
             </a>
             <a
-              href={brand.mapsUrl}
+              href={brand.directionsUrl}
               target="_blank"
               rel="noreferrer"
               className="min-h-12 border border-brand-amber px-8 py-3 text-center font-bold text-brand-amber hover:bg-brand-amber hover:text-brand-ink"
             >
-              OPEN MAP
+              GET DIRECTIONS
             </a>
           </div>
         </div>

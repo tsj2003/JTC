@@ -11,7 +11,7 @@ import Link from "next/link";
 export const metadata = pageMetadata({
   title: "जुनेजा ट्रेडिंग कारपोरेशन – इलेक्ट्रॉनिक्स रिटेल और थोक, दमोह",
   description:
-    "जुनेजा ट्रेडिंग कारपोरेशन, शॉप नंबर 6, आज़ाद मार्केट, घंटा घर, मड़िया पंगरहा, दमोह। रिटेल और थोक, थोक विक्रेता। दुकानदार और इलेक्ट्रीशियन थोक रेट लिस्ट के लिए कॉल या WhatsApp करें। सोमवार से रविवार सुबह 10 बजे से रात 9:30 बजे तक। 1960 से। Bajaj Finance EMI available।",
+    "जुनेजा ट्रेडिंग कारपोरेशन, शॉप नंबर 6, आज़ाद मार्केट, घंटा घर, मड़िया पंगरहा, दमोह। रिटेल और थोक, थोक विक्रेता। दुकानदार और इलेक्ट्रीशियन थोक रेट लिस्ट के लिए कॉल या WhatsApp करें। सोमवार से रविवार सुबह 10 बजे से रात 10 बजे तक। 1960 से। Bajaj Finance EMI available।",
   path: "/hi",
 });
 
@@ -81,7 +81,7 @@ export default function HindiHomePage() {
             <br />
             ईमेल: <a href={brand.emailHref}>{brand.email}</a>
             <br />
-            हर दिन सुबह 10 बजे से रात 9:30 बजे तक खुला। दमोह में होम डिलीवरी।
+            हर दिन सुबह 10 बजे से रात 10 बजे तक खुला। दमोह में होम डिलीवरी।
           </address>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <WhatsAppGroupButton />

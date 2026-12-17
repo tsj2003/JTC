@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import { brand } from "@/lib/brand";
-import { ceilingFansHeading, festiveHeading, festiveItemsHeading } from "@/lib/copy";
 import { brandStoreSlugs } from "@/lib/brand-stores";
 import { landings } from "@/lib/landings";
 import { insideShopPhotos } from "@/lib/shop-photos";
 
 export const SITE_URL = "https://steady-pika-d49d5d.netlify.app";
 
-export const homeTitle = "Juneja Trading Corporation – Electronics Retail & Wholesale, Damoh";
+export const homeTitle = "Juneja Trading Corporation | Sound & Electronics, Damoh";
 
-export const homeDescription = `${festiveHeading}. ${festiveItemsHeading}. ${ceilingFansHeading}. Juneja Trading Corporation is electronics retail and wholesale in Damoh, and one of the biggest wholesalers in Damoh. LED TVs, fridges, washing machines, home theatre and PA sound, solar, kisan pumps, electricals, Diwali lights and on-the-spot repair. Shopkeepers and electricians can call or WhatsApp for the wholesale rate list. ${brand.nap}. Email ${brand.email}. ${brand.emiAvailable}. ${brand.emiTerms}. Open daily 10:00–21:30.`;
+export const homeDescription =
+  "Hear DJ and PA sound systems in store at Juneja Trading Corporation near Ghanta Ghar, Damoh. Amplifiers, electronics, electrical supplies and repairs. Open daily 10 AM–10 PM.";
 
 function hreflangFor(path: string): Record<string, string> | undefined {
   if (path === "/" || path === "/hi") {
@@ -145,7 +145,7 @@ export const storeJsonLd = {
     longitude: brand.lng,
   },
   hasMap: brand.mapsUrl,
-  openingHours: "Mo-Su 10:00-21:30",
+  openingHours: `Mo-Su ${brand.openingTime}-${brand.closingTime}`,
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -158,8 +158,8 @@ export const storeJsonLd = {
         "Saturday",
         "Sunday",
       ],
-      opens: "10:00",
-      closes: "21:30",
+      opens: brand.openingTime,
+      closes: brand.closingTime,
     },
   ],
   areaServed: brand.serviceAreas.map((name) => ({

@@ -123,7 +123,7 @@ const coreLandings: Record<string, Landing> = {
     path: "/kisan-agri-damoh",
     title: "Kisan Pump Shop in Damoh | JTC Since 1960",
     description:
-      "Kisan pump shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Submersible pumps, monoblock pumps, motors, starters and sprayers. Open Mon–Sun 10:00–21:30.",
+      "Kisan pump shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Submersible pumps, monoblock pumps, motors, starters and sprayers. Open Mon–Sun 10:00–22:00.",
     h1: "Kisan (farm) products in Damoh",
     hindi: "किसान भाइयों के लिए पंप, मोटर, स्प्रेयर — दमोह में।",
     intro:
@@ -222,7 +222,7 @@ const coreLandings: Record<string, Landing> = {
     path: "/repair-damoh",
     title: "Electronics Repair Shop in Damoh | JTC Since 1960",
     description:
-      "Electronics repair shop in Damoh. On-the-spot repair of fans, mixers, irons, sound systems and lights at Juneja Trading Corporation, Ghanta Ghar, since 1960. Open Mon–Sun 10:00–21:30.",
+      "Electronics repair shop in Damoh. On-the-spot repair of fans, mixers, irons, sound systems and lights at Juneja Trading Corporation, Ghanta Ghar, since 1960. Open Mon–Sun 10:00–22:00.",
     h1: "On-the-spot repair in Damoh",
     hindi: "हाथों-हाथ रिपेयरिंग — दमोह, घंटा घर।",
     intro:
