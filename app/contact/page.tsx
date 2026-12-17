@@ -57,7 +57,7 @@ export default function ContactPage() {
             </p>
             <a
               className="inline-flex min-h-12 items-center bg-brand-copper px-6 py-3 font-bold text-white hover:bg-brand-ink"
-              href={brand.mapsUrl}
+              href={brand.directionsUrl}
               target="_blank"
               rel="noreferrer"
             >

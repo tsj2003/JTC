@@ -14,6 +14,26 @@ import ReviewButton from "./ReviewButton";
 import WhatsAppGroupButton from "./WhatsAppGroupButton";
 import { categoryOfferLine } from "@/lib/offer-copy";
 
+const soundDemoSlugs = new Set([
+  "dj-sound-system-damoh",
+  "amplifier-damoh",
+  "sound-home-theatre-damoh",
+  "sasta-speaker-damoh",
+]);
+
+const soundDemoCopy = {
+  en: "Hear a system before you buy. Call ahead to check which models are available for an in-store demo.",
+  hi: "खरीदने से पहले दुकान पर सिस्टम सुनें। आने से पहले कॉल करके पूछें कि किन मॉडलों का डेमो मिल सकता है।",
+};
+
+const soundRepairCopy = {
+  en: "Bring your amplifier, speaker or DJ sound system to Shop No. 6, Azad Market, near Ghanta Ghar. Call ahead with the model number and describe the problem. Repair options and timing depend on the fault and available parts.",
+  hi: "एम्पलीफायर, स्पीकर या डीजे साउंड सिस्टम शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास लाएँ। आने से पहले कॉल करके मॉडल नंबर और खराबी बताएँ। रिपेयर का विकल्प और समय खराबी और पुर्ज़ों की उपलब्धता पर निर्भर हैं।",
+};
+
+const soundActionClass =
+  "inline-flex min-h-12 items-center justify-center rounded-sm border px-5 py-3 text-base font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber";
+
 function speakerProductsJsonLd(products: LandingProduct[]) {
   return {
     "@context": "https://schema.org",
@@ -60,12 +80,14 @@ function speakerProductsJsonLd(products: LandingProduct[]) {
 
 const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
+  const showSoundDemo = soundDemoSlugs.has(page.slug);
+  const showSoundRepair = page.slug === "repair-damoh";
   const faqs = [...page.faqs, ...sharedFaqs(lang)];
   const hinglish = hinglishFaqsFor(page.slug);
   const visitHeading = lang === "hi" ? "दुकान पर आइए" : "Visit us";
   const hoursLine =
     lang === "hi"
-      ? "हर दिन सुबह 10 बजे से रात 9:30 बजे तक खुला। दमोह में होम डिलीवरी।"
+      ? `${brand.hoursHi}। दमोह में होम डिलीवरी।`
       : visitLine;
   const plain = [
     page.intro,
@@ -138,6 +160,27 @@ const LandingPage = ({ page }: { page: Landing }) => {
             {page.hindi}
           </p>
           {page.intro ? <p className="mt-4 max-w-2xl text-lg text-brand-cream/85">{page.intro}</p> : null}
+          {showSoundDemo || showSoundRepair ? (
+            <div className="mt-6 max-w-2xl">
+              <p className="text-base text-brand-cream">
+                {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
+              </p>
+              <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <a
+                  href={brand.phoneHref}
+                  className={`${soundActionClass} border-brand-amber bg-brand-amber text-brand-ink hover:border-brand-cream hover:bg-brand-cream`}
+                >
+                  {lang === "hi" ? "कॉल करें" : "Call"} {brand.phone}
+                </a>
+                <a
+                  href={brand.directionsUrl}
+                  className={`${soundActionClass} border-brand-cream text-brand-cream hover:bg-brand-cream hover:text-brand-ink`}
+                >
+                  {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
+                </a>
+              </div>
+            </div>
+          ) : null}
         </div>
       </header>
       {page.image ? (
@@ -267,12 +310,12 @@ const LandingPage = ({ page }: { page: Landing }) => {
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <WhatsAppGroupButton />
             <a
-              href={brand.mapsUrl}
+              href={brand.directionsUrl}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-12 items-center justify-center border border-brand-ink px-5 py-3 text-sm font-bold"
             >
-              {lang === "hi" ? "Google Maps पर खोलें" : "Open in Google Maps"}
+              {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
             </a>
             <ReviewButton />
           </div>

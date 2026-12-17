@@ -10,7 +10,7 @@ export type ShopCategoryCopy = {
 };
 
 const visit =
-  "The counter is Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661. The shop has served Damoh since 1960 and is open Monday to Sunday, 10:00 to 21:30. Call +91 99267 59557 or +91 83191 71236 and ask what is on the shelf today. Home delivery covers Damoh. People also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Many small repairs are done on the spot.";
+  "The counter is Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661. The shop has served Damoh since 1960 and is open Monday to Sunday, 10:00 to 22:00. Call +91 99267 59557 or +91 83191 71236 and ask what is on the shelf today. Home delivery covers Damoh. People also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Many small repairs are done on the spot.";
 
 const pages: ShopCategoryCopy[] = [
   {
@@ -334,7 +334,7 @@ const pages: ShopCategoryCopy[] = [
       {
         question: "Can an electrician pick up material the same day?",
         answer:
-          "Yes, during shop hours, 10:00 to 21:30, every day. Call +91 99267 59557 if the list is long, so the counter can say what is short.",
+          "Yes, during shop hours, 10:00 to 22:00, every day. Call +91 99267 59557 if the list is long, so the counter can say what is short.",
       },
     ],
   },

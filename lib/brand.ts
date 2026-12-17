@@ -1,3 +1,6 @@
+const openingTime = "10:00";
+const closingTime = "22:00";
+
 export const brand = {
   name: "Juneja Trading Corporation",
   logo: "/jtc-logo.webp",
@@ -8,7 +11,7 @@ export const brand = {
   taglineHi: "1960 से आपका विश्वास",
   taglineHiLong: "साठ साल का विश्वास — दमोह का इलेक्ट्रिकल घर",
   description:
-    "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661, has served customers since 1960. Electronics retail and wholesale: one of the biggest wholesalers in Damoh. LED TV, fridge, washing machine, AC, sound, solar, torch, fans, and fittings. Shopkeepers and electricians can call or WhatsApp for wholesale rates on LED bulbs, fans, wires, torches, speakers and Diwali lights. 0% Bajaj Finance EMI on big brands. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–21:30.",
+    "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661, has served customers since 1960. Electronics retail and wholesale: one of the biggest wholesalers in Damoh. LED TV, fridge, washing machine, AC, sound, solar, torch, fans, and fittings. Shopkeepers and electricians can call or WhatsApp for wholesale rates on LED bulbs, fans, wires, torches, speakers and Diwali lights. 0% Bajaj Finance EMI on big brands. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open every day from 10:00 AM to 10:00 PM.",
   estYear: 1960,
   foundingDate: "1960",
   slogan: "1960 से आपकी सेवा में",
@@ -20,13 +23,13 @@ export const brand = {
   address:
     "Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661",
   nap: "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661",
-  mapsUrl:
-    "https://www.google.com/maps/place/Juneja+Trading+Carporation/@23.8352138,79.4405776,17z",
-  googleReviewUrl:
-    "https://www.google.com/maps/search/?api=1&query=Juneja+Trading+Corporation+Damoh",
+  mapsUrl: "https://www.google.com/maps?cid=14151226094035161115",
+  directionsUrl:
+    "https://www.google.com/maps/dir/?api=1&destination=Juneja%20Trading%20Corporation%2C%20Damoh&destination_place_id=ChIJ3wmrfbUBgjkRG1A09ydBY8Q",
+  googleReviewUrl: "https://g.page/r/CRtQNPcnQWPEEBM/review",
   googleReviewLabel: "Review us on Google",
   mapsEmbed:
-    "https://maps.google.com/maps?q=Juneja+Trading+Carporation,+Damoh&ll=23.8352138,79.4405776&z=17&output=embed",
+    "https://maps.google.com/maps?q=Juneja%20Trading%20Corporation%2C%20Damoh&ll=23.8352138,79.4405776&z=17&output=embed",
   lat: 23.8352138,
   lng: 79.4405776,
   serviceAreas: ["Damoh", "Hatta", "Pathariya", "Tendukheda", "Jabera", "Batiyagarh"],
@@ -39,8 +42,11 @@ export const brand = {
   email: "tarandeepjuneja11@gmail.com",
   emailHref: "mailto:tarandeepjuneja11@gmail.com",
   gstNote: "GST registered retail and wholesale · Proprietorship",
-  hours: "Mon–Sun, 10:00–21:30",
-  hoursNote: "Open every day, 10:00–21:30",
+  openingTime,
+  closingTime,
+  hours: `Mon–Sun, ${openingTime}–${closingTime}`,
+  hoursNote: `Open every day, ${openingTime}–${closingTime}`,
+  hoursHi: "हर दिन सुबह 10 बजे से रात 10 बजे तक खुला",
   whatsappGroupUrl: "https://chat.whatsapp.com/JWFnoPCzfa2E56kBplbjrk",
   whatsappGroupLabel: "Join our WhatsApp group for new arrivals & offers",
   whatsappEnquiryLabel: "WhatsApp enquiry",

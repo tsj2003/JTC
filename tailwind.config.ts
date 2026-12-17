@@ -20,9 +20,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-display)", "Teko", "sans-serif"],
-        sans: ["var(--font-body)", "Source Sans 3", "sans-serif"],
-        hindi: ["var(--font-hindi)", "Noto Sans Devanagari", "sans-serif"],
+        display: ["Teko", "sans-serif"],
+        sans: ["Source Sans 3", "sans-serif"],
+        hindi: ["Noto Sans Devanagari", "sans-serif"],
       },
       keyframes: {
         marquee: {

@@ -5,7 +5,7 @@ const englishFaqs: LandingFaq[] = [
   {
     question: "What are the shop timings?",
     answer:
-      "Juneja Trading Corporation is open Monday to Sunday, 10:00 AM to 9:30 PM, at Shop No. 6, Azad Market, Ghanta Ghar, Damoh.",
+      "Juneja Trading Corporation is open Monday to Sunday, 10:00 AM to 10:00 PM, at Shop No. 6, Azad Market, Ghanta Ghar, Damoh.",
   },
   {
     question: "Is Bajaj Finance EMI available?",
@@ -34,7 +34,7 @@ const hindiFaqs: LandingFaq[] = [
   {
     question: "दमोह में दुकान का समय क्या है?",
     answer:
-      "जुनेजा ट्रेडिंग कारपोरेशन घंटा घर, आज़ाद मार्केट, दमोह में सोमवार से रविवार तक सुबह 10 बजे से रात 9:30 बजे तक खुला रहता है।",
+      "जुनेजा ट्रेडिंग कारपोरेशन घंटा घर, आज़ाद मार्केट, दमोह में सोमवार से रविवार तक सुबह 10 बजे से रात 10 बजे तक खुला रहता है।",
   },
   {
     question: "क्या बजाज फाइनेंस की ईएमआई मिलती है?",

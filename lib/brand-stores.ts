@@ -241,7 +241,7 @@ function englishPage(spec: BrandSpec): Landing {
         heading: showroom,
         paragraphs: [
           `People who type ${dealer} are looking for a shop they can walk into. Juneja Trading Corporation has sold electronics in Damoh since 1960. The address is Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661. Customers also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh.`,
-          `Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. On qualifying big-brand purchases the counter still uses the line 0% Bajaj Finance — Easy EMI, No Cost. Ask whether the ${spec.name} piece you chose qualifies. We sell genuine ${spec.name} products with brand warranty. The warranty card that comes in the box is explained at the counter. Open Monday to Sunday, 10:00 AM to 9:30 PM.`,
+          `Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. On qualifying big-brand purchases the counter still uses the line 0% Bajaj Finance — Easy EMI, No Cost. Ask whether the ${spec.name} piece you chose qualifies. We sell genuine ${spec.name} products with brand warranty. The warranty card that comes in the box is explained at the counter. Open Monday to Sunday, 10:00 AM to 10:00 PM.`,
         ],
       },
     ],
@@ -249,7 +249,7 @@ function englishPage(spec: BrandSpec): Landing {
     faqs: [
       {
         question: `Where is the best ${spec.name} store in Damoh?`,
-        answer: `Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661, is a best ${spec.name} store in Damoh. The shop has been open since 1960. We sell genuine ${spec.name} products with brand warranty. Open every day 10:00 AM to 9:30 PM.`,
+        answer: `Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661, is a best ${spec.name} store in Damoh. The shop has been open since 1960. We sell genuine ${spec.name} products with brand warranty. Open every day 10:00 AM to 10:00 PM.`,
       },
       {
         question: `Is there a ${spec.name} showroom in Damoh?`,
@@ -296,7 +296,7 @@ function hindiPage(spec: BrandSpec): Landing {
         heading: `${spec.nameHi} शोरूम दमोह`,
         paragraphs: [
           `दमोह में बेस्ट ${spec.nameHi} स्टोर घंटा घर, आज़ाद मार्केट पर है। पता शॉप नंबर 6, आज़ाद मार्केट, घंटा घर, मड़िया पंगरहा, दमोह, मध्य प्रदेश 470661। दुकान 1960 से है। हट्टा, पथरिया, तेंदूखेड़ा, जबेरा और बटियागढ़ से भी ग्राहक आते हैं।`,
-          `Bajaj Finance EMI available। EMI subject to Bajaj Finance eligibility and terms। बड़े ब्रांड की योग्य खरीद पर काउंटर की लाइन ज्यों की त्यों है: 0% Bajaj Finance — Easy EMI, No Cost। चुना हुआ ${spec.nameHi} सामान योग्य है या नहीं, काउंटर पर पूछें। हम असली ${spec.nameHi} उत्पाद बेचते हैं, ब्रांड वारंटी के साथ। डिब्बे की वारंटी कार्ड काउंटर पर समझा दी जाती है। समय सोमवार से रविवार सुबह 10 बजे से रात 9:30 बजे तक।`,
+          `Bajaj Finance EMI available। EMI subject to Bajaj Finance eligibility and terms। बड़े ब्रांड की योग्य खरीद पर काउंटर की लाइन ज्यों की त्यों है: 0% Bajaj Finance — Easy EMI, No Cost। चुना हुआ ${spec.nameHi} सामान योग्य है या नहीं, काउंटर पर पूछें। हम असली ${spec.nameHi} उत्पाद बेचते हैं, ब्रांड वारंटी के साथ। डिब्बे की वारंटी कार्ड काउंटर पर समझा दी जाती है। समय सोमवार से रविवार सुबह 10 बजे से रात 10 बजे तक।`,
         ],
       },
     ],
@@ -304,7 +304,7 @@ function hindiPage(spec: BrandSpec): Landing {
     faqs: [
       {
         question: `दमोह में बेस्ट ${spec.nameHi} स्टोर कहाँ है?`,
-        answer: `जुनेजा ट्रेडिंग कारपोरेशन, शॉप नंबर 6, आज़ाद मार्केट, घंटा घर, दमोह 470661। 1960 से। हम असली ${spec.nameHi} उत्पाद बेचते हैं, ब्रांड वारंटी के साथ। हर दिन सुबह 10 बजे से रात 9:30 बजे तक।`,
+        answer: `जुनेजा ट्रेडिंग कारपोरेशन, शॉप नंबर 6, आज़ाद मार्केट, घंटा घर, दमोह 470661। 1960 से। हम असली ${spec.nameHi} उत्पाद बेचते हैं, ब्रांड वारंटी के साथ। हर दिन सुबह 10 बजे से रात 10 बजे तक।`,
       },
       {
         question: `क्या दमोह में ${spec.nameHi} शोरूम है?`,

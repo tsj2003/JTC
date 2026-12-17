@@ -9,7 +9,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/sound-home-theatre-damoh",
     title: "Home Theatre Shop in Damoh | JTC Since 1960",
     description:
-      "Home theatre shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, Azad Market, since 1960. Soundbars, amplifiers, DJ and PA systems, in-store demo, repair and home delivery. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–21:30.",
+      "Home theatre shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, Azad Market, since 1960. Soundbars, amplifiers, DJ and PA systems, in-store demo, repair and home delivery. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–22:00.",
     h1: "Home theatre shop in Damoh",
     hindi: "दमोह में होम थिएटर की दुकान — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -52,7 +52,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "Why buy a home theatre from JTC",
         paragraphs: [
           "Juneja Trading Corporation has served Damoh since 1960. The same shop sells the television, the sound system and, when you need it, the repair. Many small sound repairs are done on the spot at Ghanta Ghar. Larger jobs depend on parts, and the counter will say so instead of promising a time it cannot keep.",
-          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. The older line on big brands remains: 0% Bajaj Finance — Easy EMI, No Cost. Ask which purchase qualifies before you count on a zero-interest plan. Home delivery runs across Damoh, and customers also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. The shop is open Monday to Sunday, 10:00 AM to 9:30 PM.",
+          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. The older line on big brands remains: 0% Bajaj Finance — Easy EMI, No Cost. Ask which purchase qualifies before you count on a zero-interest plan. Home delivery runs across Damoh, and customers also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. The shop is open Monday to Sunday, 10:00 AM to 10:00 PM.",
         ],
       },
       {
@@ -104,7 +104,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/solar-damoh",
     title: "Solar Panel Shop in Damoh | JTC Since 1960",
     description:
-      "Solar panel shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar panels, solar lights, solar fans, inverters and batteries. Home delivery and repair. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–21:30.",
+      "Solar panel shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar panels, solar lights, solar fans, inverters and batteries. Home delivery and repair. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–22:00.",
     h1: "Solar panel shop in Damoh",
     hindi: "दमोह में सोलर पैनल की दुकान — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -147,7 +147,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "Why buy solar from JTC",
         paragraphs: [
           "The shop has been in Damoh since 1960, at Ghanta Ghar, so the same people who sell the panel can look at an older inverter or a fan that has stopped. Many small repairs are done on the spot. A panel or a battery that needs a part is explained plainly.",
-          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Ask whether the kit you chose qualifies. Home delivery covers Damoh. Hours are Monday to Sunday, 10:00 AM to 9:30 PM. Customers from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh use the same counter.",
+          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Ask whether the kit you chose qualifies. Home delivery covers Damoh. Hours are Monday to Sunday, 10:00 AM to 10:00 PM. Customers from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh use the same counter.",
         ],
       },
       {
@@ -191,7 +191,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/ceiling-fans-damoh",
     title: "Ceiling Fan Shop in Damoh | Best ceiling fans in Damoh | JTC Since 1960",
     description:
-      "Ceiling fan shop in Damoh. Best ceiling fans in Damoh at Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, since 1960. Orient, Atomberg, Crompton, Havells, Usha and others. Home delivery. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–21:30.",
+      "Ceiling fan shop in Damoh. Best ceiling fans in Damoh at Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, since 1960. Orient, Atomberg, Crompton, Havells, Usha and others. Home delivery. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Open Mon–Sun 10:00–22:00.",
     h1: "Ceiling fan shop in Damoh",
     hindi: "दमोह में सीलिंग फैन की दुकान — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -234,7 +234,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "Why buy a ceiling fan from JTC",
         paragraphs: [
           "Juneja Trading Corporation has served Damoh since 1960. The fan, the regulator and the repair sit in one shop at Ghanta Ghar. Many small fan repairs are done on the spot. If the motor is beyond a quick repair, the counter will say whether to rewind or replace.",
-          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. A single fan rarely needs finance; a houseful of fans bought with other electricals might. Ask. Home delivery covers Damoh. Hours are Monday to Sunday, 10:00 AM to 9:30 PM.",
+          "Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. A single fan rarely needs finance; a houseful of fans bought with other electricals might. Ask. Home delivery covers Damoh. Hours are Monday to Sunday, 10:00 AM to 10:00 PM.",
         ],
       },
       {
@@ -281,7 +281,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/dj-sound-system-damoh",
     title: "DJ Sound System Shop in Damoh | JTC Since 1960",
     description:
-      "DJ sound system shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. DJ speakers, amplifiers and mics for weddings and shops. Demo in store. Call for today's price. Open Mon–Sun 10:00–21:30.",
+      "DJ sound system shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. DJ speakers, amplifiers and mics for weddings and shops. Demo in store. Call for today's price. Open Mon–Sun 10:00–22:00.",
     h1: "DJ sound system shop in Damoh",
     hindi: "दमोह में डीजे साउंड सिस्टम — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -306,7 +306,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "Service area",
         paragraphs: [
-          "The shop serves Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh from Ghanta Ghar. It has been open since 1960, Monday to Sunday, 10:00 AM to 9:30 PM. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
+          "The shop serves Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh from Ghanta Ghar. It has been open since 1960, Monday to Sunday, 10:00 AM to 10:00 PM. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
         ],
       },
     ],
@@ -333,7 +333,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/amplifier-damoh",
     title: "Amplifier Shop in Damoh | JTC Since 1960",
     description:
-      "Amplifier shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. PA amplifiers, horn speakers and mics. Repair and today's price at the counter. Open Mon–Sun 10:00–21:30.",
+      "Amplifier shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. PA amplifiers, horn speakers and mics. Repair and today's price at the counter. Open Mon–Sun 10:00–22:00.",
     h1: "Amplifier shop in Damoh",
     hindi: "दमोह में एम्पलीफायर की दुकान — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -358,7 +358,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "Service area",
         paragraphs: [
-          "Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Customers come from Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Open Monday to Sunday, 10:00 AM to 9:30 PM. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
+          "Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Customers come from Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Open Monday to Sunday, 10:00 AM to 10:00 PM. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
         ],
       },
     ],
@@ -384,7 +384,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/led-bulb-wholesale-damoh",
     title: "LED Bulb Wholesale in Damoh | JTC Since 1960",
     description:
-      "LED bulb wholesale in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Bulbs, battens and fittings for homes, shops and contractors. Call for today's wholesale rate. Open Mon–Sun 10:00–21:30.",
+      "LED bulb wholesale in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Bulbs, battens and fittings for homes, shops and contractors. Call for today's wholesale rate. Open Mon–Sun 10:00–22:00.",
     h1: "LED bulb wholesale in Damoh",
     hindi: "दमोह में एलईडी बल्ब थोक — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -432,7 +432,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/emergency-light-damoh",
     title: "Emergency Light Shop in Damoh | JTC Since 1960",
     description:
-      "Emergency light shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Emergency lights, emergency bulbs, torches and rechargeable lights. Repair on the spot. Open Mon–Sun 10:00–21:30.",
+      "Emergency light shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Emergency lights, emergency bulbs, torches and rechargeable lights. Repair on the spot. Open Mon–Sun 10:00–22:00.",
     h1: "Emergency light shop in Damoh",
     hindi: "दमोह में इमरजेंसी लाइट की दुकान — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -450,7 +450,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "Service area and the shop",
         paragraphs: [
-          "Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Serving Damoh since 1960, and customers from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Open Monday to Sunday, 10:00 AM to 9:30 PM. Home delivery across Damoh. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
+          "Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Serving Damoh since 1960, and customers from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Open Monday to Sunday, 10:00 AM to 10:00 PM. Home delivery across Damoh. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
         ],
       },
     ],
@@ -466,7 +466,7 @@ export const localSeoPages: Record<string, Landing> = {
     faqs: [
       {
         question: "Where can I buy an emergency light in Damoh?",
-        answer: "Juneja Trading Corporation, Ghanta Ghar, Azad Market, Damoh. Open every day 10:00 AM to 9:30 PM.",
+        answer: "Juneja Trading Corporation, Ghanta Ghar, Azad Market, Damoh. Open every day 10:00 AM to 10:00 PM.",
       },
       {
         question: "Do you repair emergency lights?",
@@ -479,7 +479,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/inverter-battery-damoh",
     title: "Inverter and Battery Shop in Damoh | JTC Since 1960",
     description:
-      "Inverter and battery shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Home UPS, inverters and batteries, next to the solar and electrical counter. Call for today's price. Open Mon–Sun 10:00–21:30.",
+      "Inverter and battery shop in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Home UPS, inverters and batteries, next to the solar and electrical counter. Call for today's price. Open Mon–Sun 10:00–22:00.",
     h1: "Inverter and battery shop in Damoh",
     hindi: "दमोह में इनवर्टर और बैटरी — घंटा घर, आज़ाद मार्केट।",
     intro:
@@ -498,7 +498,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "Buying notes and service area",
         paragraphs: [
           "Ask about the battery warranty printed by the maker, the space the battery needs, and whether your existing wiring can take the inverter. The shop has been in Damoh since 1960 and will tell you if the old inverter is worth repair. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
-          "The shop serves Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Address: Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open Monday to Sunday, 10:00 AM to 9:30 PM. Home delivery across Damoh.",
+          "The shop serves Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Address: Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open Monday to Sunday, 10:00 AM to 10:00 PM. Home delivery across Damoh.",
         ],
       },
     ],
@@ -525,7 +525,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/tv-on-emi-damoh",
     title: "TV on EMI in Damoh | JTC Since 1960",
     description:
-      "TV on EMI in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. LED and smart TVs. Open Mon–Sun 10:00–21:30.",
+      "TV on EMI in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. LED and smart TVs. Open Mon–Sun 10:00–22:00.",
     h1: "TV on EMI in Damoh",
     hindi: "दमोह में ईएमआई पर टीवी — घंटा घर, आज़ाद मार्केट।",
     showEmi: true,
@@ -545,7 +545,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "What to bring and where the shop is",
         paragraphs: [
           "Ask the counter which documents the finance company wants that week. Do not assume a plan from another city matches Damoh. The television, a soundbar and the EMI conversation can happen in one visit. The home theatre page covers the sound.",
-          "Juneja Trading Corporation has served Damoh since 1960. Address: Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open Monday to Sunday, 10:00 AM to 9:30 PM. Customers come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh.",
+          "Juneja Trading Corporation has served Damoh since 1960. Address: Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open Monday to Sunday, 10:00 AM to 10:00 PM. Customers come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh.",
         ],
       },
     ],
@@ -572,7 +572,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/kisan-torch-damoh",
     title: "Best Kisan Torch in Damoh | JTC Since 1960",
     description:
-      "Best kisan torch in Damoh at Juneja Trading Corporation, Ghanta Ghar, Azad Market, since 1960. Long-range rechargeable LED torches for farmers and night field work. Call for today's price. Repair on the spot. Open Mon–Sun 10:00–21:30.",
+      "Best kisan torch in Damoh at Juneja Trading Corporation, Ghanta Ghar, Azad Market, since 1960. Long-range rechargeable LED torches for farmers and night field work. Call for today's price. Repair on the spot. Open Mon–Sun 10:00–22:00.",
     h1: "Best kisan torch in Damoh",
     hindi: "दमोह में किसान टॉर्च — रात के खेत के काम के लिए लंबी रेंज की रिचार्जेबल एलईडी टॉर्च।",
     intro:
@@ -598,7 +598,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "Why Juneja Trading Corporation",
         paragraphs: [
-          "The shop has served Damoh since 1960. Many torches, chargers and rechargeable lights are repaired on the spot at Ghanta Ghar. Bring the torch if the beam has gone weak or the charger no longer takes a charge. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Home delivery covers Damoh. Open Monday to Sunday, 10:00 AM to 9:30 PM.",
+          "The shop has served Damoh since 1960. Many torches, chargers and rechargeable lights are repaired on the spot at Ghanta Ghar. Bring the torch if the beam has gone weak or the charger no longer takes a charge. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Home delivery covers Damoh. Open Monday to Sunday, 10:00 AM to 10:00 PM.",
           "Customers come from Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Call before you travel from another town if you need one particular torch switched on and charged for a look. Pumps, motors and sprayers are on the kisan page. A fence energizer for neelgai is on the jhatka machine page.",
         ],
       },
@@ -616,7 +616,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         question: "Where can I buy the best kisan torch in Damoh?",
         answer:
-          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Ask for a long-range rechargeable LED torch for night field work. Open every day 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Ask for a long-range rechargeable LED torch for night field work. Open every day 10:00 AM to 10:00 PM.",
       },
       {
         question: "Is a kisan torch the same as an emergency light?",
@@ -640,7 +640,7 @@ export const localSeoPages: Record<string, Landing> = {
     path: "/jhatka-machine-damoh",
     title: "Jhatka Machine in Damoh | JTC Since 1960",
     description:
-      "Jhatka machine in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar and electric fence energizers to protect crops from neelgai and animals. Types, voltage, solar models, installation help and repair. Call for today's price. Open Mon–Sun 10:00–21:30.",
+      "Jhatka machines and FRP fencing rods in Damoh at Juneja Trading Corporation, Ghanta Ghar, since 1960. Solar and electric fence energizers to protect crops from neelgai and animals. Types, voltage, solar models, installation help and repair. Call for today's price. Open Mon–Sun 10:00–22:00.",
     h1: "Jhatka machine in Damoh",
     hindi: "दमोह में झटका मशीन — नीलगाय और जानवरों से खेत की सुरक्षा।",
     intro:
@@ -651,6 +651,12 @@ export const localSeoPages: Record<string, Landing> = {
         paragraphs: [
           "A jhatka machine sends a short pulse down a fence wire. The pulse is what turns animals back. It is not a steady current sitting on the wire. Farmers around Damoh ask for one when neelgai, stray cattle or other animals are entering the crop at night.",
           "Two kinds sit on this counter. An electric energizer runs from a mains point near the fence. A solar energizer carries a panel and a battery, so the fence keeps pulsing where there is no line, or where the line drops in the evening. Some units are battery-only. Say which power you actually have at the field, and the shop will show the matching type from current stock.",
+        ],
+      },
+      {
+        heading: "FRP fencing rods for jhatka machines",
+        paragraphs: [
+          `Juneja Trading Corporation sells fibre-reinforced plastic (FRP) rods, also called FRP sticks, for farm fencing used with a jhatka machine. Call ${phone} before visiting the Damoh shop to check available lengths, diameters and stock.`,
         ],
       },
       {
@@ -672,7 +678,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "Why JTC, and who the shop serves",
         paragraphs: [
-          "Juneja Trading Corporation has been at Ghanta Ghar since 1960. The same shop sells the pumps and the kisan torches, so a fence, a night torch and a pump question can be one visit. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Home delivery across Damoh. Open Monday to Sunday, 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation has been at Ghanta Ghar since 1960. The same shop sells the pumps and the kisan torches, so a fence, a night torch and a pump question can be one visit. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Home delivery across Damoh. Open Monday to Sunday, 10:00 AM to 10:00 PM.",
           "Address: Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Serving farmers from Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh.",
         ],
       },
@@ -688,7 +694,11 @@ export const localSeoPages: Record<string, Landing> = {
       {
         question: "Where can I buy a jhatka machine in Damoh?",
         answer:
-          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Solar and electric fence energizers for crop protection. Open every day 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Solar and electric fence energizers for crop protection. Open every day 10:00 AM to 10:00 PM.",
+      },
+      {
+        question: "Where can I buy FRP sticks for jhatka machine fencing in Damoh?",
+        answer: `Ask for FRP fencing rods at Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar. Call ${phone} to confirm the size you need and current stock.`,
       },
       {
         question: "Should I take a solar or an electric jhatka machine?",
@@ -766,7 +776,7 @@ export const localSeoPages: Record<string, Landing> = {
         heading: "Best price in Damoh",
         paragraphs: [
           "People who type best price in Damoh or low price speaker Damoh are usually comparing a small Bluetooth speaker with a larger home theatre. Start with the printed prices: SoRoo K1 ₹699 and Yoroto YO-J15 ₹1,700. Then listen. A cube that fills a shop counter is a different job from a 4.1 set under a television.",
-          "The home theatre page covers soundbars, PA and the larger sets whose prices are quoted at the counter. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Email tarandeepjuneja11@gmail.com. Open every day from 10:00 AM to 9:30 PM at Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661.",
+          "The home theatre page covers soundbars, PA and the larger sets whose prices are quoted at the counter. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms. Email tarandeepjuneja11@gmail.com. Open every day from 10:00 AM to 10:00 PM at Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661.",
         ],
       },
     ],
@@ -791,7 +801,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         question: "Where is the speaker counter?",
         answer:
-          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Open every day 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Open every day 10:00 AM to 10:00 PM.",
       },
     ],
   },
@@ -835,7 +845,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         heading: "How to ask for the rate list",
         paragraphs: [
-          "Walk in, call, or WhatsApp. Say you want wholesale rates, the items, and how many. The shop is open Monday to Sunday, 10:00 AM to 9:30 PM. Customers also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Home delivery covers Damoh. Bajaj Finance EMI available on qualifying retail purchases. EMI subject to Bajaj Finance eligibility and terms.",
+          "Walk in, call, or WhatsApp. Say you want wholesale rates, the items, and how many. The shop is open Monday to Sunday, 10:00 AM to 10:00 PM. Customers also come from Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh. Home delivery covers Damoh. Bajaj Finance EMI available on qualifying retail purchases. EMI subject to Bajaj Finance eligibility and terms.",
           "The shop has traded in Damoh since 1960. Retail and wholesale share the counter. If you only need one television, one fan or one speaker, the retail pages still apply and the printed prices on those pages do not change.",
         ],
       },
@@ -871,7 +881,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         question: "Where is the wholesale counter?",
         answer:
-          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open every day 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Madiya Pangarha, Damoh 470661. Open every day 10:00 AM to 10:00 PM.",
       },
     ],
   },
@@ -916,7 +926,7 @@ export const localSeoPages: Record<string, Landing> = {
             ", or WhatsApp, and ask for today's rate. Email " +
             brand.email +
             ". A figure that is not on this page is not a price.",
-          "Fast on-the-spot repair means many small jobs are done while you wait at Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. A job that needs a part the shop does not have is not promised for the same hour. The counter says so. Open every day from 10:00 AM to 9:30 PM.",
+          "Fast on-the-spot repair means many small jobs are done while you wait at Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. A job that needs a part the shop does not have is not promised for the same hour. The counter says so. Open every day from 10:00 AM to 10:00 PM.",
         ],
       },
     ],
@@ -933,7 +943,7 @@ export const localSeoPages: Record<string, Landing> = {
       {
         question: "Where is torch repair in Damoh?",
         answer:
-          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Rechargeable, kisan, solar, searchlight and emergency lights. Open every day 10:00 AM to 9:30 PM.",
+          "Juneja Trading Corporation, Shop No. 6, Azad Market, Ghanta Ghar, Damoh 470661. Rechargeable, kisan, solar, searchlight and emergency lights. Open every day 10:00 AM to 10:00 PM.",
       },
       {
         question: "Do you fit a genuine battery?",
