@@ -44,6 +44,7 @@ export type Landing = {
   intro?: string;
   showEmi?: boolean;
   showOffers?: boolean;
+  showSharedFaqs?: boolean;
   lang?: "en" | "hi";
   sections: LandingSection[];
   faqs: LandingFaq[];
@@ -225,6 +226,7 @@ const coreLandings: Record<string, Landing> = {
     links: [
       { href: "/led-bulb-wholesale-damoh", label: "LED bulb wholesale in Damoh" },
       { href: "/product/rr-avidite-neo-9w-led-bulb", label: "RR Avidite Neo 9W LED bulb, wholesale rates available" },
+      { href: "/winter-appliances-damoh", label: "Room heaters, immersion rods and geysers in Damoh" },
       { href: "/hi/electricals-damoh", label: "यह पेज हिन्दी में" },
     ],
   },
@@ -423,7 +425,57 @@ const coreLandings: Record<string, Landing> = {
       },
     ],
     links: [
-      { href: "/electricals-damoh", label: "Room heaters, immersion rods and geysers in Damoh" },
+      { href: "/winter-appliances-damoh", label: "Room heaters, immersion rods and geysers in Damoh" },
+    ],
+  },
+  "winter-appliances-damoh": {
+    slug: "winter-appliances-damoh",
+    path: "/winter-appliances-damoh",
+    title: "Room Heaters, Immersion Rods & Geysers in Damoh | JTC",
+    description:
+      "Ask Juneja Trading Corporation near Ghanta Ghar, Damoh, about current options for room heaters, immersion rods and water geysers before you visit.",
+    h1: "Winter appliances in Damoh",
+    hindi: "रूम हीटर, इमर्शन रॉड और गीजर — घंटा घर, दमोह।",
+    intro:
+      "Call ahead to ask about current options at Juneja Trading Corporation, Shop No. 6, Azad Market, near Ghanta Ghar in Damoh.",
+    showOffers: false,
+    showSharedFaqs: false,
+    sections: [
+      {
+        id: "room-heaters",
+        heading: "Room heaters",
+        paragraphs: [
+          "When you ask about a Bajaj room heater, tell the shop the size of the room you want to heat. Mention the heater type or wattage if you know it.",
+        ],
+        showVisitActions: true,
+      },
+      {
+        id: "immersion-rods",
+        heading: "Immersion rods",
+        paragraphs: [
+          "For an immersion rod water heater, tell us the wattage you want if you know it. If you are replacing one, read out its model and wattage or bring a photo of the label.",
+        ],
+        showVisitActions: true,
+      },
+      {
+        id: "geysers",
+        heading: "Water geysers",
+        paragraphs: [
+          "When you ask about a Bajaj water heater (geyser), say whether you want instant or storage, the capacity in litres if you know it, and where it needs to fit. If you are still choosing a capacity, say how many people will use it.",
+        ],
+        showVisitActions: true,
+      },
+    ],
+    faqs: [
+      {
+        question: "When can I visit the shop?",
+        answer: `${brand.hoursNote}. Call ${brand.phone} to check today's options before you travel.`,
+      },
+    ],
+    links: [
+      { href: "/electricals-damoh", label: "Electrical supplies in Damoh" },
+      { href: "/appliances-damoh", label: "Home appliances in Damoh" },
+      { href: "/hi/winter-appliances-damoh", label: "यह पेज हिन्दी में" },
     ],
   },
 };

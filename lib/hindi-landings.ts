@@ -182,6 +182,7 @@ const coreHindiLandings: Record<string, Landing> = {
     links: [
       { href: "/hi/led-bulb-wholesale-damoh", label: "दमोह में एलईडी बल्ब थोक" },
       { href: "/product/rr-avidite-neo-9w-led-bulb", label: "आरआर एविडाइट नियो 9W एलईडी बल्ब, थोक रेट उपलब्ध" },
+      { href: "/hi/winter-appliances-damoh", label: "दमोह में रूम हीटर, इमर्शन रॉड और गीजर" },
       { href: "/electricals-damoh", label: "This page in English" },
     ],
   },
@@ -392,7 +393,58 @@ const coreHindiLandings: Record<string, Landing> = {
       },
     ],
     links: [
-      { href: "/hi/electricals-damoh", label: "दमोह में रूम हीटर, इमर्शन रॉड और गीजर" },
+      { href: "/hi/winter-appliances-damoh", label: "दमोह में रूम हीटर, इमर्शन रॉड और गीजर" },
+    ],
+  },
+  "winter-appliances-damoh": {
+    slug: "winter-appliances-damoh",
+    path: "/hi/winter-appliances-damoh",
+    lang: "hi",
+    title: "दमोह में रूम हीटर, इमर्शन रॉड और गीजर | जुनेजा ट्रेडिंग कारपोरेशन",
+    description:
+      "रूम हीटर, इमर्शन रॉड या गीजर के लिए आने से पहले जुनेजा ट्रेडिंग कारपोरेशन, घंटा घर, दमोह में फ़ोन करके मौजूदा विकल्प पूछें।",
+    h1: "दमोह में सर्दियों के उपकरण",
+    hindi: "रूम हीटर, इमर्शन रॉड और गीजर — घंटा घर, दमोह।",
+    intro:
+      "जुनेजा ट्रेडिंग कारपोरेशन की दुकान शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास, दमोह में है। आने से पहले कॉल करके मौजूदा विकल्प पूछ लें।",
+    showOffers: false,
+    showSharedFaqs: false,
+    sections: [
+      {
+        id: "room-heaters",
+        heading: "रूम हीटर",
+        paragraphs: [
+          "बजाज रूम हीटर के बारे में पूछते समय कमरे का आकार बताएँ। अगर हीटर का प्रकार या वॉटेज पहले से तय है, तो कॉल पर वह भी बताएँ।",
+        ],
+        showVisitActions: true,
+      },
+      {
+        id: "immersion-rods",
+        heading: "इमर्शन रॉड",
+        paragraphs: [
+          "इमर्शन रॉड वॉटर हीटर का वॉटेज पता हो तो कॉल पर बताएँ। पुरानी रॉड बदल रहे हैं तो उसका मॉडल और वॉटेज बताएँ या लेबल की फोटो साथ लाएँ।",
+        ],
+        showVisitActions: true,
+      },
+      {
+        id: "geysers",
+        heading: "गीजर",
+        paragraphs: [
+          "बजाज वॉटर हीटर (गीजर) के लिए बताएँ कि इंस्टेंट चाहिए या स्टोरेज वाला, कितने लीटर का चाहिए और कहाँ लगाना है। क्षमता तय नहीं है तो बताएं कि कितने लोग इस्तेमाल करेंगे।",
+        ],
+        showVisitActions: true,
+      },
+    ],
+    faqs: [
+      {
+        question: "दुकान पर कब आ सकते हैं?",
+        answer: `${brand.hoursHi}। आने से पहले ${brand.phone} पर कॉल करके आज के विकल्प पूछ लें।`,
+      },
+    ],
+    links: [
+      { href: "/hi/electricals-damoh", label: "दमोह में इलेक्ट्रिकल सामान" },
+      { href: "/hi/appliances-damoh", label: "दमोह में घरेलू उपकरण" },
+      { href: "/winter-appliances-damoh", label: "This page in English" },
     ],
   },
 };

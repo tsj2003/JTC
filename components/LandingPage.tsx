@@ -102,8 +102,12 @@ const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
   const showSoundRepair = page.slug === "repair-damoh";
   const showSoundVisit = showSoundRepair || soundDemoSlugs.has(page.slug);
-  const showHeaderVisit = showSoundVisit || page.slug === "electricals-damoh" || page.slug === "frp-fencing-rods-damoh";
-  const faqs = [...page.faqs, ...sharedFaqs(lang)];
+  const showHeaderVisit =
+    showSoundVisit ||
+    page.slug === "electricals-damoh" ||
+    page.slug === "frp-fencing-rods-damoh" ||
+    page.slug === "winter-appliances-damoh";
+  const faqs = page.showSharedFaqs === false ? page.faqs : [...page.faqs, ...sharedFaqs(lang)];
   const hinglish = hinglishFaqsFor(page.slug);
   const visitHeading = lang === "hi" ? "दुकान पर आइए" : "Visit us";
   const hoursLine =
