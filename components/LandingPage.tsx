@@ -181,6 +181,14 @@ const LandingPage = ({ page }: { page: Landing }) => {
                   label: lang === "hi" ? "रिपेयर के लिए WhatsApp करें" : "Ask about a repair on WhatsApp",
                 } : undefined}
               />
+              {showSoundDemo ? (
+                <Link
+                  href="/contact#shop-sign"
+                  className="mt-3 inline-flex min-h-11 items-center rounded-sm border border-brand-cream/50 px-3 text-sm font-semibold text-brand-cream hover:border-brand-amber hover:text-brand-amber focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-amber"
+                >
+                  {lang === "hi" ? "दुकान का बोर्ड देखें" : "See the shop sign"}
+                </Link>
+              ) : null}
             </div>
           ) : null}
         </div>

@@ -1,6 +1,7 @@
 import { SectionTitle } from "@/components";
 import { brand, whatsappEnquiryHref } from "@/lib/brand";
 import { pageMetadata } from "@/lib/seo";
+import Image from "next/image";
 
 export const metadata = pageMetadata({
   title: `Contact ${brand.name}, Azad Market, Damoh 470661`,
@@ -21,24 +22,42 @@ export default function ContactPage() {
           Walk in at {brand.nap}, or call before you travel for a
           specific TV, fridge, AC, fan, or PA set.
         </p>
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <a
-            className="inline-flex min-h-12 items-center justify-center bg-brand-copper px-6 py-3 font-bold text-white hover:bg-brand-ink"
-            href={brand.directionsUrl}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Get directions
-          </a>
-          <a
-            className="inline-flex min-h-12 items-center justify-center bg-[#0E6E62] px-6 py-3 font-bold text-white hover:bg-[#075E54]"
-            href={whatsappEnquiryHref(brand.phoneRaw, "product availability or repairs")}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Chat with the shop on WhatsApp
-          </a>
-        </div>
+        <section id="shop-sign" aria-label="Shop sign and directions" className="mt-6 scroll-mt-6">
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              className="inline-flex min-h-12 items-center justify-center bg-brand-copper px-6 py-3 font-bold text-white hover:bg-brand-ink"
+              href={brand.directionsUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Get directions
+            </a>
+            <a
+              className="inline-flex min-h-12 items-center justify-center bg-[#0E6E62] px-6 py-3 font-bold text-white hover:bg-[#075E54]"
+              href={whatsappEnquiryHref(brand.phoneRaw, "product availability or repairs")}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat with the shop on WhatsApp
+            </a>
+          </div>
+          <figure className="mt-6 max-w-2xl border border-brand-ink/10 bg-white">
+            <Image
+              src="/shop-board.png"
+              alt="Red Juneja Trading Corporation name sign in Hindi"
+              width={1024}
+              height={300}
+              sizes="(max-width: 704px) calc(100vw - 2rem), 672px"
+              className="h-auto w-full"
+            />
+            <figcaption className="space-y-1 p-4 text-brand-soot">
+              <p>Red Juneja Trading Corporation sign at Shop No. 6, Azad Market, near Ghanta Ghar, Damoh.</p>
+              <p lang="hi" className="font-hindi">
+                दमोह में घंटा घर के पास, आज़ाद मार्केट की शॉप नंबर 6 पर जुनेजा ट्रेडिंग कारपोरेशन का लाल बोर्ड।
+              </p>
+            </figcaption>
+          </figure>
+        </section>
         <div className="mt-10 grid gap-8 lg:grid-cols-2">
           <div className="space-y-6 border border-brand-ink/10 bg-white p-6 sm:p-8">
             <p>
