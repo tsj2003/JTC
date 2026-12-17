@@ -165,12 +165,23 @@ const coreLandings: Record<string, Landing> = {
   "electricals-damoh": {
     slug: "electricals-damoh",
     path: "/electricals-damoh",
-    title: `Electrical Shop in Damoh | ${ceilingFansHeading} | ${festiveHeading} | JTC Since 1960`,
+    title: "Electrical Supply Store in Damoh | Juneja Trading Corporation",
     description:
-      "Shop for wires, switches, fans, LED bulbs, room heaters, immersion rods and geysers at Juneja Trading Corporation near Ghanta Ghar, Damoh.",
-    h1: "Electrical goods in Damoh",
-    hindi: "वायर, स्विच, पंखे, एलईडी लाइट — दमोह की इलेक्ट्रिकल दुकान।",
+      "Shop for house wire, switches, sockets, MCBs, extension boards and LED lighting at Juneja Trading Corporation near Ghanta Ghar, Damoh. Retail and wholesale.",
+    h1: "Electrical supplies in Damoh",
+    hindi: "वायर, स्विच, सॉकेट, एमसीबी, एक्सटेंशन बोर्ड और एलईडी लाइट — घंटा घर, दमोह।",
+    intro: `Electricians, shopkeepers and homeowners can shop retail or wholesale at ${brand.streetAddress}. Call ahead to check the size or rating you need.`,
     sections: [
+      {
+        heading: "Wires, switches, MCBs and LED lighting",
+        items: [
+          "House wires and cables (Finolex, RR Kabel and others; confirm stock)",
+          "Switches, sockets, MCBs, extension boards",
+          "LED bulbs, battens and street lights (Philips, Surya, Havells and others)",
+          "RR Lighting Avidite Neo 9W high beam LED bulb, B22, 1 star. Wholesale rates are available.",
+          "Bulk orders for contractors and electricians",
+        ],
+      },
       {
         heading: "Room heaters, immersion rods and geysers",
         paragraphs: [
@@ -200,17 +211,6 @@ const coreLandings: Record<string, Landing> = {
           "Emergency lights",
           "Emergency bulbs",
           "LED bulbs",
-        ],
-      },
-      {
-        heading: "What we offer",
-        items: [
-          "House wires and cables (Finolex, RR Kabel and others; confirm stock)",
-          "Switches, sockets, MCBs, extension boards",
-          "Ceiling, table, pedestal and rechargeable fans (Atomberg, Orient, Crompton, Havells, Usha and others)",
-          "LED bulbs, battens and street lights (Philips, Surya, Havells and others)",
-          "RR Lighting Avidite Neo 9W high beam LED bulb, B22, 1 star. Wholesale rates are available.",
-          "Bulk orders for contractors and electricians",
         ],
       },
     ],

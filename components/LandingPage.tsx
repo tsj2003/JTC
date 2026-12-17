@@ -100,8 +100,8 @@ function speakerProductsJsonLd(products: LandingProduct[]) {
 
 const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
-  const showSoundDemo = soundDemoSlugs.has(page.slug);
   const showSoundRepair = page.slug === "repair-damoh";
+  const showSoundVisit = showSoundRepair || soundDemoSlugs.has(page.slug);
   const faqs = [...page.faqs, ...sharedFaqs(lang)];
   const hinglish = hinglishFaqsFor(page.slug);
   const visitHeading = lang === "hi" ? "दुकान पर आइए" : "Visit us";
@@ -180,11 +180,13 @@ const LandingPage = ({ page }: { page: Landing }) => {
             {page.hindi}
           </p>
           {page.intro ? <p className="mt-4 max-w-2xl text-lg text-brand-cream/85">{page.intro}</p> : null}
-          {showSoundDemo || showSoundRepair ? (
+          {showSoundVisit || page.slug === "electricals-damoh" ? (
             <div className="mt-6 max-w-2xl">
-              <p className="text-base text-brand-cream">
-                {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
-              </p>
+              {showSoundVisit ? (
+                <p className="text-base text-brand-cream">
+                  {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
+                </p>
+              ) : null}
               <VisitActions lang={lang} darkBackground />
             </div>
           ) : null}
