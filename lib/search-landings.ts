@@ -147,7 +147,21 @@ const targets: SearchTarget[] = [
   },
   {
     slug: "kisan-agri-damoh",
-    terms: ["farm products", "agriculture", "किसान उत्पाद", "कृषि"],
+    terms: [
+      "farm products",
+      "farm equipment",
+      "farm implements",
+      "farming tools",
+      "farm supplies",
+      "farm supply store",
+      "kisan products",
+      "agriculture",
+      "किसान उत्पाद",
+      "किसान सामान",
+      "कृषि",
+      "खेती का सामान",
+      "खेती के उपकरण",
+    ],
   },
   {
     slug: "kisan-agri-damoh",
