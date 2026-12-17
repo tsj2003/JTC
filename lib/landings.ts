@@ -242,12 +242,42 @@ const coreLandings: Record<string, Landing> = {
       "The repair counter handles amplifiers, speakers and DJ sound systems. Many small repairs, including rechargeable torches, can be done while you wait.",
     sections: [
       {
-        heading: "What we offer",
+        id: "sound-repair",
+        showVisitActions: true,
+        heading: "DJ amplifier, speaker and sound system repair",
+        paragraphs: [
+          "Call ahead with the model number and tell us what is wrong with your amplifier, speaker or DJ sound system. For a large speaker or a setup with several units, ask the counter what to bring before transporting it. Repair options and timing depend on the fault and available parts.",
+        ],
+      },
+      {
+        id: "small-appliance-repair",
+        showVisitActions: true,
+        heading: "Fan, mixer grinder, iron and induction cooktop repair",
+        paragraphs: [
+          "Call with the appliance model and describe the fault. Ask what to bring to the repair counter at Shop No. 6, Azad Market, near Ghanta Ghar. We can discuss repair options once we check the appliance.",
+        ],
+      },
+      {
+        id: "led-tv-repair",
+        showVisitActions: true,
+        heading: "LED TV repair assessment",
+        paragraphs: [
+          "Before transporting your LED TV, call with its brand, screen size, model number and symptoms. Ask whether the shop can assess your set and whether to bring it in.",
+        ],
+      },
+      {
+        id: "winter-appliance-repair",
+        showVisitActions: true,
+        heading: "Room heater, geyser and immersion rod repair enquiries",
+        paragraphs: [
+          "Call ahead with the appliance model and describe the fault. Ask if the shop can assess your room heater, geyser or immersion rod and what to bring. Repair options depend on the fault and available parts.",
+        ],
+      },
+      {
+        heading: "What else we offer",
         items: [
-          "Torch repair in Damoh: rechargeable, kisan, solar, searchlight and emergency lights, on the spot while you wait",
+          "Torch repair in Damoh: rechargeable, kisan and solar torches, searchlights and emergency lights",
           "Hand-to-hand repair: many small items fixed while you wait (confirm item types with shop)",
-          "Fans, mixer grinders, irons, induction cooktops",
-          "Amplifiers, speakers and sound systems",
           "Rechargeable lights, torches, chargers, adapters",
           "Pumps and motors",
           "Honest advice: repair or replace",
@@ -390,6 +420,9 @@ const coreLandings: Record<string, Landing> = {
         answer: brand.nap,
       },
     ],
+    links: [
+      { href: "/repair-damoh#led-tv-repair", label: "LED TV repair assessment in Damoh" },
+    ],
   },
   "appliances-damoh": {
     slug: "appliances-damoh",
@@ -473,6 +506,7 @@ const coreLandings: Record<string, Landing> = {
       },
     ],
     links: [
+      { href: "/repair-damoh#winter-appliance-repair", label: "Room heater, geyser and immersion rod repair enquiries" },
       { href: "/electricals-damoh", label: "Electrical supplies in Damoh" },
       { href: "/appliances-damoh", label: "Home appliances in Damoh" },
       { href: "/hi/winter-appliances-damoh", label: "यह पेज हिन्दी में" },

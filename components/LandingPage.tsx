@@ -27,9 +27,9 @@ const soundDemoCopy = {
   hi: "खरीदने से पहले दुकान पर सिस्टम सुनें। आने से पहले कॉल करके पूछें कि किन मॉडलों का डेमो मिल सकता है।",
 };
 
-const soundRepairCopy = {
-  en: "Bring your amplifier, speaker or DJ sound system to Shop No. 6, Azad Market, near Ghanta Ghar. Call ahead with the model number and describe the problem. Repair options and timing depend on the fault and available parts.",
-  hi: "एम्पलीफायर, स्पीकर या डीजे साउंड सिस्टम शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास लाएँ। आने से पहले कॉल करके मॉडल नंबर और खराबी बताएँ। रिपेयर का विकल्प और समय खराबी और पुर्ज़ों की उपलब्धता पर निर्भर हैं।",
+const repairVisitCopy = {
+  en: "Before you visit Shop No. 6, Azad Market, near Ghanta Ghar, call or message with the item, model number and what went wrong. On WhatsApp, you can include a photo of the label. Repair options and timing depend on the fault and available parts.",
+  hi: "शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास आने से पहले कॉल या मैसेज करके सामान का नाम, मॉडल नंबर और खराबी बताएँ। WhatsApp पर लेबल की फोटो भी भेज सकते हैं। रिपेयर का विकल्प और समय खराबी और पुर्ज़ों की उपलब्धता पर निर्भर हैं।",
 };
 
 function speakerProductsJsonLd(products: LandingProduct[]) {
@@ -78,10 +78,11 @@ function speakerProductsJsonLd(products: LandingProduct[]) {
 
 const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
-  const showSoundRepair = page.slug === "repair-damoh";
-  const showSoundVisit = showSoundRepair || soundDemoSlugs.has(page.slug);
+  const showRepairVisit = page.slug === "repair-damoh";
+  const showSoundDemo = soundDemoSlugs.has(page.slug);
   const showHeaderVisit =
-    showSoundVisit ||
+    showRepairVisit ||
+    showSoundDemo ||
     page.slug === "electricals-damoh" ||
     page.slug === "frp-fencing-rods-damoh" ||
     page.slug === "winter-appliances-damoh";
@@ -165,12 +166,19 @@ const LandingPage = ({ page }: { page: Landing }) => {
           {page.intro ? <p className="mt-4 max-w-2xl text-lg text-brand-cream/85">{page.intro}</p> : null}
           {showHeaderVisit ? (
             <div className="mt-6 max-w-2xl">
-              {showSoundVisit ? (
+              {showRepairVisit || showSoundDemo ? (
                 <p className="text-base text-brand-cream">
-                  {(showSoundRepair ? soundRepairCopy : soundDemoCopy)[lang]}
+                  {(showRepairVisit ? repairVisitCopy : soundDemoCopy)[lang]}
                 </p>
               ) : null}
-              <VisitActions lang={lang} darkBackground />
+              <VisitActions
+                lang={lang}
+                darkBackground
+                whatsappEnquiry={showRepairVisit ? {
+                  href: whatsappEnquiryHref(brand.phoneRaw, "a repair"),
+                  label: lang === "hi" ? "रिपेयर के लिए WhatsApp करें" : "Ask about a repair on WhatsApp",
+                } : undefined}
+              />
             </div>
           ) : null}
         </div>

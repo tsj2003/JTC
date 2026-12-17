@@ -52,19 +52,6 @@ const targets: SearchTarget[] = [
     ],
   },
   {
-    slug: "torch-repair-damoh",
-    terms: ["torch repair", "torch repairing", "kisan torch repair", "kissan torch repair", "टॉर्च रिपेयर", "टॉर्च रिपेयरिंग"],
-  },
-  {
-    slug: "repair-damoh",
-    terms: [
-      "electronics repair", "electronic repair", "electronics repairing", "sound system repair", "sound repair",
-      "speaker repair", "amplifier repair", "dj amplifier repair", "dj repair", "fan repair", "repair", "repairing",
-      "इलेक्ट्रॉनिक्स रिपेयर", "साउंड सिस्टम रिपेयर", "स्पीकर रिपेयर", "एम्पलीफायर रिपेयर", "ऐम्प्लिफायर रिपेयर",
-      "डीजे रिपेयर", "रिपेयर", "रिपेयरिंग",
-    ],
-  },
-  {
     slug: "dj-sound-system-damoh",
     terms: [
       "dj", "dj sound", "dj sound system", "dj speaker", "pa system", "pa sound system", "pa speaker",
@@ -127,41 +114,85 @@ const targets: SearchTarget[] = [
   },
 ];
 
+const repairTargets: SearchTarget[] = [
+  {
+    slug: "torch-repair-damoh",
+    terms: [
+      "torch", "torches", "kisan torch", "kissan torch", "searchlight", "emergency light", "emergency lights",
+      "टॉर्च", "टोर्च", "किसान टॉर्च", "सर्चलाइट", "इमरजेंसी लाइट",
+    ],
+  },
+  {
+    slug: "repair-damoh",
+    sectionId: "sound-repair",
+    terms: [
+      "speaker", "speakers", "vintox rocker", "amplifier", "amplifiers", "amplifer", "amp", "dj", "dj amplifier",
+      "sound system", "sound systems", "pa system", "स्पीकर", "डीजे", "डीजे ऐम्प्लिफायर", "साउंड सिस्टम", "पीए सिस्टम",
+      "एम्पलीफायर", "एम्प्लीफायर", "एम्प्लिफायर", "ऐम्प्लिफायर", "ऐम्प्लीफायर", "एंपलीफायर",
+    ],
+  },
+  {
+    slug: "repair-damoh",
+    sectionId: "small-appliance-repair",
+    terms: [
+      "fan", "fans", "ceiling fan", "pankha", "mixer", "mixer grinder", "mixer grinders", "iron", "irons",
+      "induction", "induction cooktop", "पंखा", "पंखे", "फैन", "मिक्सर", "मिक्सर ग्राइंडर",
+      "आयरन", "इस्त्री", "इंडक्शन", "इण्डक्शन",
+    ],
+  },
+  {
+    slug: "repair-damoh",
+    sectionId: "led-tv-repair",
+    terms: ["tv", "led tv", "smart tv", "television", "टीवी", "एलईडी टीवी", "स्मार्ट टीवी", "टेलीविजन", "टेलीविज़न"],
+  },
+  {
+    slug: "repair-damoh",
+    sectionId: "winter-appliance-repair",
+    terms: [
+      "room heater", "blower heater", "heater", "geyser", "water heater", "immersion rod",
+      "रूम हीटर", "ब्लोअर हीटर", "हीटर", "गीजर", "गीज़र", "वॉटर हीटर", "इमर्शन रॉड",
+    ],
+  },
+];
+
 function normalize(value: string) {
   return value.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
 }
 
-const searchableTargets = targets.map(({ terms, ...target }) => ({
-  ...target,
-  terms: terms.map((term) => {
-    const normalized = normalize(term);
-    return { phrase: ` ${normalized} `, words: normalized.split(" ").length };
-  }),
-}));
+function indexTargets(entries: SearchTarget[]) {
+  return entries.map(({ terms, ...target }) => ({
+    ...target,
+    terms: terms.map((term) => {
+      const normalized = normalize(term);
+      return { phrase: ` ${normalized} `, words: normalized.split(" ").length };
+    }),
+  }));
+}
+
+const searchableTargets = indexTargets(targets);
+const searchableRepairTargets = indexTargets(repairTargets);
+const repairIntentTerms = ["repair", "repairs", "repairing", "reparing", "marammat", "रिपेयर", "रिपेयरिंग", "मरम्मत"];
 
 export function searchLandingPages(query: string, lang: "en" | "hi") {
   const phrase = ` ${normalize(query)} `;
-  const isRepairSearch = ["repair", "repairs", "repairing", "रिपेयर", "रिपेयरिंग", "मरम्मत"]
-    .some((term) => phrase.includes(` ${term} `));
-  const matches = searchableTargets.map(({ terms, ...target }) => ({
+  const isRepairSearch = repairIntentTerms.some((term) => phrase.includes(` ${term} `));
+  const candidates = isRepairSearch ? searchableRepairTargets : searchableTargets;
+  const matches = candidates.map(({ terms, ...target }) => ({
     ...target,
-    score: isRepairSearch && target.sectionId === "pa-microphone-sets"
-      ? 0
-      : Math.max(0, ...terms.filter((term) => phrase.includes(term.phrase)).map((term) => term.words)),
+    score: Math.max(0, ...terms.filter((term) => phrase.includes(term.phrase)).map((term) => term.words)),
   }));
   const highestScore = Math.max(0, ...matches.map((match) => match.score));
-  if (!highestScore) return [];
+  const bestMatches = matches.filter(({ score }) => score > 0 && score === highestScore);
+  if (isRepairSearch && !bestMatches.length) bestMatches.push({ slug: "repair-damoh", score: 0 });
 
-  return matches
-    .filter(({ score }) => score === highestScore)
-    .flatMap(({ slug, sectionId }) => {
-      const page = (lang === "hi" ? hindiLandings[slug] : undefined) ?? landings[slug];
-      if (!page) return [];
-      const section = page.sections.find(({ id }) => id && id === sectionId);
-      return [{
-        href: section ? `${page.path}#${section.id}` : page.path,
-        label: section?.heading ?? page.h1,
-        lang: page.lang ?? "en",
-      }];
-    });
+  return bestMatches.flatMap(({ slug, sectionId }) => {
+    const page = (lang === "hi" ? hindiLandings[slug] : undefined) ?? landings[slug];
+    if (!page) return [];
+    const section = page.sections.find(({ id }) => id && id === sectionId);
+    return [{
+      href: section ? `${page.path}#${section.id}` : page.path,
+      label: section?.heading ?? page.h1,
+      lang: page.lang ?? "en",
+    }];
+  });
 }

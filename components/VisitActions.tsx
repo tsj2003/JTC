@@ -6,9 +6,11 @@ const actionClass =
 export default function VisitActions({
   lang,
   darkBackground = false,
+  whatsappEnquiry,
 }: {
   lang: "en" | "hi";
   darkBackground?: boolean;
+  whatsappEnquiry?: { href: string; label: string };
 }) {
   const directionsClass = darkBackground
     ? "border-brand-cream text-brand-cream hover:bg-brand-cream hover:text-brand-ink"
@@ -25,6 +27,16 @@ export default function VisitActions({
       <a href={brand.directionsUrl} className={`${actionClass} ${directionsClass}`}>
         {lang === "hi" ? "दुकान का रास्ता देखें" : "Get directions"}
       </a>
+      {whatsappEnquiry ? (
+        <a
+          href={whatsappEnquiry.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`${actionClass} border-transparent bg-[#0E6E62] text-white hover:bg-[#075E54]`}
+        >
+          {whatsappEnquiry.label}
+        </a>
+      ) : null}
     </div>
   );
 }
