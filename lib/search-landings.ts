@@ -14,6 +14,17 @@ const targets: SearchTarget[] = [
     terms: ["au-60", "au60", "au-40xt", "au40xt", "horn driver unit", "हॉर्न ड्राइवर"],
   },
   {
+    slug: "dj-sound-system-damoh",
+    sectionId: "pa-microphone-sets",
+    terms: [
+      "pa microphone", "pa microphones", "pa microphone set", "pa microphone sets",
+      "microphone", "microphones", "microphone shop", "microphone set", "microphone sets", "pa mic", "pa mics", "pa mic set",
+      "pa system mic", "pa system microphone", "mic shop", "mic set", "mic sets",
+      "पीए माइक", "पीए माइक सेट", "पीए सिस्टम माइक", "पीए माइक्रोफोन", "पीए माइक्रोफ़ोन",
+      "माइक", "माइक्रोफोन", "माइक्रोफ़ोन", "माइक सेट", "माइक की दुकान", "माइक्रोफोन की दुकान", "माइक्रोफ़ोन की दुकान",
+    ],
+  },
+  {
     slug: "sasta-speaker-damoh",
     sectionId: "vintox-rocker",
     terms: ["vintox rocker", "vintox", "विंटॉक्स रॉकर", "विन्टॉक्स रॉकर"],
@@ -130,9 +141,13 @@ const searchableTargets = targets.map(({ terms, ...target }) => ({
 
 export function searchLandingPages(query: string, lang: "en" | "hi") {
   const phrase = ` ${normalize(query)} `;
+  const isRepairSearch = ["repair", "repairs", "repairing", "रिपेयर", "रिपेयरिंग", "मरम्मत"]
+    .some((term) => phrase.includes(` ${term} `));
   const matches = searchableTargets.map(({ terms, ...target }) => ({
     ...target,
-    score: Math.max(0, ...terms.filter((term) => phrase.includes(term.phrase)).map((term) => term.words)),
+    score: isRepairSearch && target.sectionId === "pa-microphone-sets"
+      ? 0
+      : Math.max(0, ...terms.filter((term) => phrase.includes(term.phrase)).map((term) => term.words)),
   }));
   const highestScore = Math.max(0, ...matches.map((match) => match.score));
   if (!highestScore) return [];

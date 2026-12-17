@@ -274,6 +274,14 @@ export const localSeoPagesHi: Record<string, Landing> = {
         ],
       },
       {
+        id: "pa-microphone-sets",
+        showVisitActions: true,
+        heading: "दमोह में पीए माइक सेट",
+        paragraphs: [
+          "दुकान, मंदिर या समारोह के लिए पीए माइक सेट चाहिए? अपने एम्पलीफायर का मॉडल नंबर या उसके इनपुट पैनल की फोटो साथ लाएँ और बताएँ कि माइक कहाँ इस्तेमाल होगा। घंटा घर की दुकान पर पीए सिस्टम का डेमो लें और बोलकर देखें कि आवाज़ कितनी साफ़ सुनाई देती है। आने से पहले कॉल करके माइक सेट की उपलब्धता और डेमो का समय पूछ लें।",
+        ],
+      },
+      {
         id: "ahuja-pa-driver-units",
         showVisitActions: true,
         heading: "Ahuja AU-60 और AU-40XT हॉर्न ड्राइवर यूनिट",

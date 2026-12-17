@@ -10,15 +10,30 @@ import {
 } from "@/components";
 import { EmiSection } from "@/components/EmiNotice";
 import { brand } from "@/lib/brand";
+import { localCatalog } from "@/lib/catalog";
 import { applianceTvCategories } from "@/lib/copy";
 import { sanitize } from "@/lib/sanitize";
 import CategoryGuide from "@/components/CategoryGuide";
-import { shopCategoryCopy } from "@/lib/shop-category-copy";
+import { shopCategoryCopies, shopCategoryCopy } from "@/lib/shop-category-copy";
 import { offerMeta } from "@/lib/offer-copy";
 import { pageMetadata } from "@/lib/seo";
 import { categoryMenuList } from "@/lib/utils";
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import React from "react";
+
+const shopCategoryPaths = new Set([
+  ...categoryMenuList.map(({ href }) => href),
+  ...shopCategoryCopies.map(({ slug }) => `/shop/${slug}`),
+  ...localCatalog.flatMap(({ category }) => category?.name ? [`/shop/${category.name}`] : []),
+]);
+
+function getShopCategory(slug?: string[]) {
+  if (!slug?.length) return undefined;
+  const [category] = slug;
+  if (slug.length !== 1 || !shopCategoryPaths.has(`/shop/${category}`)) notFound();
+  return category;
+}
 
 const categoryHeading = (category?: string) => {
   if (!category) return "All products";
@@ -36,7 +51,7 @@ export async function generateMetadata({
   params: Promise<{ slug?: string[] }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const category = slug?.[0];
+  const category = getShopCategory(slug);
   if (!category) {
     return pageMetadata({
       title: "Shop electronics and electricals in Damoh | Juneja Trading Corporation",
@@ -45,7 +60,6 @@ export async function generateMetadata({
     });
   }
   const label = categoryHeading(category);
-  const path = `/shop/${(slug ?? [category]).join("/")}`;
   const copy = shopCategoryCopy(category);
   const emi = applianceTvCategories.has(category)
     ? ` ${brand.emiAvailable}. ${brand.emiTerms}`
@@ -59,15 +73,15 @@ export async function generateMetadata({
           `${copy.title} (${copy.titleHi}) at ${brand.nap}. Call ${brand.phone} for today's price. Open ${brand.hours}.`,
         )
       : `Shop ${label} at ${brand.nap}. Call ${brand.phone} or ${brand.phone2} for today's price.${emi}`,
-    path,
+    path: `/shop/${category}`,
   });
 }
 
 const ShopPage = async ({ params, searchParams }: { params: Promise<{ slug?: string[] }>, searchParams: Promise<{ [key: string]: string | string[] | undefined }> }) => {
   const awaitedParams = await params;
+  const category = getShopCategory(awaitedParams.slug);
   const awaitedSearchParams = await searchParams;
   
-  const category = awaitedParams?.slug?.[0];
   const heading = sanitize(categoryHeading(category));
   const copy = shopCategoryCopy(category);
 

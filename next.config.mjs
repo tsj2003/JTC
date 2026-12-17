@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+    // Keep canonical links and crawler directives in the document head.
+    htmlLimitedBots: /.*/,
     eslint: {
       ignoreDuringBuilds: true,
     },

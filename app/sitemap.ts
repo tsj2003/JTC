@@ -16,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/history",
     "/hi/history",
     "/contact",
-    "/search",
     ...landingList.map((page) => page.path),
     ...Object.values(hindiLandings).map((page) => page.path),
     ...brandStoreList.map((page) => page.path),

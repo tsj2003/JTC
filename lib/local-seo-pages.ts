@@ -304,6 +304,14 @@ export const localSeoPages: Record<string, Landing> = {
         ],
       },
       {
+        id: "pa-microphone-sets",
+        showVisitActions: true,
+        heading: "PA microphone sets in Damoh",
+        paragraphs: [
+          "Looking for a PA microphone set for a shop, temple or function? Bring your amplifier’s model number or a photo of its input panel and tell us where you’ll use it. Ask to hear how speech sounds through the PA setup at our Ghanta Ghar shop. Call ahead to check availability and arrange a demo.",
+        ],
+      },
+      {
         id: "ahuja-pa-driver-units",
         showVisitActions: true,
         heading: "Ahuja AU-60 and AU-40XT horn driver units",
