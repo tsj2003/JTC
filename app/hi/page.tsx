@@ -1,7 +1,7 @@
 import FaqList from "@/components/FaqList";
 import ReviewButton from "@/components/ReviewButton";
 import WhatsAppGroupButton from "@/components/WhatsAppGroupButton";
-import { brand } from "@/lib/brand";
+import { brand, whatsappEnquiryHref } from "@/lib/brand";
 import { sharedFaqs } from "@/lib/faqs";
 import { hindiBrandStoreList } from "@/lib/brand-stores";
 import { hindiLandings } from "@/lib/hindi-landings";
@@ -37,14 +37,30 @@ export default function HindiHomePage() {
             रिपेयर। दुकानदार और इलेक्ट्रीशियन एलईडी बल्ब, पंखे, तार, टॉर्च, स्पीकर और दिवाली लाइट का
             थोक रेट कॉल या WhatsApp पर पूछें।
           </p>
-          <p className="mt-6">
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link
               href="/hi/wholesale-electronics-damoh"
-              className="inline-flex min-h-12 items-center bg-brand-amber px-6 py-3 font-bold text-brand-ink"
+              className="inline-flex min-h-12 items-center justify-center bg-brand-amber px-6 py-3 font-bold text-brand-ink"
             >
               थोक रेट
             </Link>
-          </p>
+            <a
+              href={brand.directionsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-12 items-center justify-center border border-brand-cream px-6 py-3 font-bold text-brand-cream hover:bg-brand-cream hover:text-brand-ink"
+            >
+              दुकान का रास्ता देखें
+            </a>
+            <a
+              href={whatsappEnquiryHref(brand.phoneRaw, "wholesale rates")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center bg-[#0E6E62] px-6 py-3 font-bold text-white hover:bg-[#075E54]"
+            >
+              दुकान से WhatsApp पर बात करें
+            </a>
+          </div>
         </div>
       </header>
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">

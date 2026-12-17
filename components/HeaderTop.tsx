@@ -41,13 +41,13 @@ const HeaderTop = () => {
           </li>
           <li>
             <a
-              href={brand.mapsUrl}
+              href={brand.directionsUrl}
               target="_blank"
               rel="noreferrer"
               className="flex min-h-11 items-center gap-x-2 font-semibold"
             >
-              <FaLocationDot className="text-brand-amber" />
-              Shop No. 6, Azad Market, Madiya Pangarha
+              <FaLocationDot aria-hidden="true" className="shrink-0 text-brand-amber" />
+              Directions to Shop No. 6, Azad Market, Ghanta Ghar
             </a>
           </li>
           <li className="hidden md:block">

@@ -1,4 +1,4 @@
-import { brand } from "@/lib/brand";
+import { brand, whatsappEnquiryHref } from "@/lib/brand";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -42,7 +42,16 @@ const Hero = () => {
             Retail & Wholesale. One of the biggest wholesalers in Damoh.
             Samsung, LG, Haier and more on the counter. Fridge, washing machine,
             LED TV and AC on 0% Bajaj Finance. Shopkeepers and electricians can
-            call or WhatsApp for wholesale rates. Walk in at Shop No. 6, Azad
+            call or{" "}
+            <a
+              href={whatsappEnquiryHref(brand.phoneRaw, "wholesale rates")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-brand-amber underline underline-offset-4"
+            >
+              message the shop on WhatsApp
+            </a>{" "}
+            for wholesale rates. Walk in at Shop No. 6, Azad
             Market, Ghanta Ghar, Madiya Pangarha, Damoh, Madhya Pradesh 470661.
           </p>
           <div className="flex flex-col gap-2 sm:flex-row">

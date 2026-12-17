@@ -1,7 +1,6 @@
 import { SectionTitle } from "@/components";
-import { brand } from "@/lib/brand";
+import { brand, whatsappEnquiryHref } from "@/lib/brand";
 import { pageMetadata } from "@/lib/seo";
-import WhatsAppGroupButton from "@/components/WhatsAppGroupButton";
 
 export const metadata = pageMetadata({
   title: `Contact ${brand.name}, Azad Market, Damoh 470661`,
@@ -22,16 +21,34 @@ export default function ContactPage() {
           Walk in at {brand.nap}, or call before you travel for a
           specific TV, fridge, AC, fan, or PA set.
         </p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <a
+            className="inline-flex min-h-12 items-center justify-center bg-brand-copper px-6 py-3 font-bold text-white hover:bg-brand-ink"
+            href={brand.directionsUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Get directions
+          </a>
+          <a
+            className="inline-flex min-h-12 items-center justify-center bg-[#0E6E62] px-6 py-3 font-bold text-white hover:bg-[#075E54]"
+            href={whatsappEnquiryHref(brand.phoneRaw, "product availability or repairs")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat with the shop on WhatsApp
+          </a>
+        </div>
         <div className="mt-10 grid gap-8 lg:grid-cols-2">
           <div className="space-y-6 border border-brand-ink/10 bg-white p-6 sm:p-8">
             <p>
               <span className="block text-sm uppercase tracking-widest text-brand-copper">
                 Phone
               </span>
-              <a className="block text-2xl font-semibold hover:text-brand-copper" href={brand.phoneHref}>
+              <a className="flex min-h-11 items-center text-2xl font-semibold hover:text-brand-copper" href={brand.phoneHref}>
                 {brand.phone}
               </a>
-              <a className="block text-2xl font-semibold hover:text-brand-copper" href={brand.phone2Href}>
+              <a className="flex min-h-11 items-center text-2xl font-semibold hover:text-brand-copper" href={brand.phone2Href}>
                 {brand.phone2}
               </a>
             </p>
@@ -55,15 +72,6 @@ export default function ContactPage() {
               </span>
               <span className="text-xl font-semibold">{brand.hours}</span>
             </p>
-            <a
-              className="inline-flex min-h-12 items-center bg-brand-copper px-6 py-3 font-bold text-white hover:bg-brand-ink"
-              href={brand.directionsUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Open in Google Maps
-            </a>
-            <WhatsAppGroupButton />
           </div>
           <iframe
             title="Juneja Trading Corporation on Google Maps"
