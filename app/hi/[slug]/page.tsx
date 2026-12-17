@@ -1,6 +1,5 @@
 import LandingPage from "@/components/LandingPage";
 import { hindiLandings } from "@/lib/hindi-landings";
-import { offerMeta } from "@/lib/offer-copy";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -25,7 +24,7 @@ export async function generateMetadata({
   }
   return pageMetadata({
     title: page.title,
-    description: offerMeta(page.description),
+    description: page.description,
     path: page.path,
   });
 }

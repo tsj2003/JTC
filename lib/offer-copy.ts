@@ -15,8 +15,8 @@ export function offerMeta(description: string) {
   return extra.length ? `${text} ${extra.join(" ")}` : text;
 }
 
-export function withOfferMeta<T extends { description: string }>(page: T): T {
-  return { ...page, description: offerMeta(page.description) };
+export function withOfferMeta<T extends { description: string; showOffers?: boolean }>(page: T): T {
+  return page.showOffers === false ? page : { ...page, description: offerMeta(page.description) };
 }
 
 export function productOfferSentence(title: string) {

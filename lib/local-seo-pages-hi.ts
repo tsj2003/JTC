@@ -571,6 +571,7 @@ export const localSeoPagesHi: Record<string, Landing> = {
     links: [
       { href: "/hi/kisan-agri-damoh", label: "दमोह में किसान पंप और मोटर" },
       { href: "/hi/kisan-torch-damoh", label: "दमोह में किसान टॉर्च" },
+      { href: "/hi/frp-fencing-rods-damoh", label: "FRP स्टिक के साइज़ और उपलब्धता" },
       { href: "/hi/solar-damoh", label: "दमोह में सोलर पैनल" },
       { href: "/hi/repair-damoh", label: "दमोह में मौके पर रिपेयर" },
       { href: "/jhatka-machine-damoh", label: "This page in English" },
@@ -600,6 +601,45 @@ export const localSeoPagesHi: Record<string, Landing> = {
         answer:
           "काउंटर अर्थिंग, लाइव तार और इंसुलेटर समझाता है। खेत पर जाना तभी तय होता है जब आप पूछें और खर्च पक्का हो। रिपेयर के लिए मशीन घंटा घर, आज़ाद मार्केट की दुकान पर ले आइए।",
       },
+    ],
+  },
+  "frp-fencing-rods-damoh": {
+    slug: "frp-fencing-rods-damoh",
+    path: "/hi/frp-fencing-rods-damoh",
+    lang: "hi",
+    title: "दमोह में खेत की बाड़ के लिए FRP स्टिक | जुनेजा ट्रेडिंग कारपोरेशन",
+    description:
+      "खेत की बाड़ के लिए FRP स्टिक के बारे में जुनेजा ट्रेडिंग कारपोरेशन, घंटा घर, दमोह में पूछें। आने से पहले साइज़ और मात्रा की उपलब्धता फ़ोन पर पक्की करें।",
+    h1: "दमोह में खेत की बाड़ के लिए FRP स्टिक",
+    hindi: "झटका मशीन वाली बाड़ के लिए एफआरपी रॉड।",
+    intro:
+      "खेत की बाड़ में झटका मशीन के साथ इस्तेमाल होने वाली FRP स्टिक के बारे में जुनेजा ट्रेडिंग कारपोरेशन से पूछें। दुकान शॉप नंबर 6, आज़ाद मार्केट, घंटा घर के पास, दमोह में है।",
+    showOffers: false,
+    image: {
+      src: "/real/frp-fencing-rods-damoh.webp",
+      width: 1280,
+      height: 960,
+      alt: "खेत की बाड़ के लिए FRP रॉड के बंडल",
+    },
+    sections: [
+      {
+        heading: "आने से पहले रॉड का साइज़ और संख्या पक्की करें",
+        paragraphs: [
+          "कॉल करके अपनी ज़रूरत की लंबाई, मोटाई और रॉड की संख्या बताएँ। दुकान उपलब्ध साइज़ और मात्रा बता सकेगी।",
+        ],
+        showVisitActions: true,
+      },
+    ],
+    faqs: [
+      {
+        question: "FRP का मतलब क्या है?",
+        answer: "FRP का पूरा नाम फाइबर-रीइन्फोर्स्ड प्लास्टिक है। यहाँ इसका मतलब झटका मशीन वाली खेत की बाड़ में इस्तेमाल होने वाली रॉड है।",
+      },
+    ],
+    links: [
+      { href: "/hi/jhatka-machine-damoh", label: "दमोह में झटका मशीन" },
+      { href: "/hi/kisan-agri-damoh", label: "दमोह में किसान उपकरण" },
+      { href: "/frp-fencing-rods-damoh", label: "This page in English" },
     ],
   },
   "sasta-speaker-damoh": {

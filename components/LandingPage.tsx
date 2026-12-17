@@ -102,6 +102,7 @@ const LandingPage = ({ page }: { page: Landing }) => {
   const lang = page.lang ?? "en";
   const showSoundRepair = page.slug === "repair-damoh";
   const showSoundVisit = showSoundRepair || soundDemoSlugs.has(page.slug);
+  const showHeaderVisit = showSoundVisit || page.slug === "electricals-damoh" || page.slug === "frp-fencing-rods-damoh";
   const faqs = [...page.faqs, ...sharedFaqs(lang)];
   const hinglish = hinglishFaqsFor(page.slug);
   const visitHeading = lang === "hi" ? "दुकान पर आइए" : "Visit us";
@@ -180,7 +181,7 @@ const LandingPage = ({ page }: { page: Landing }) => {
             {page.hindi}
           </p>
           {page.intro ? <p className="mt-4 max-w-2xl text-lg text-brand-cream/85">{page.intro}</p> : null}
-          {showSoundVisit || page.slug === "electricals-damoh" ? (
+          {showHeaderVisit ? (
             <div className="mt-6 max-w-2xl">
               {showSoundVisit ? (
                 <p className="text-base text-brand-cream">
@@ -206,9 +207,13 @@ const LandingPage = ({ page }: { page: Landing }) => {
       ) : null}
       {page.showEmi ? <EmiSection /> : null}
       <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-        <OfferBadges lang={lang} />
-        {rateMentions < 2 ? (
-          <p className={`mt-4 text-lg leading-8 ${lang === "hi" ? "font-hindi" : ""}`}>{categoryOfferLine(lang)}</p>
+        {page.showOffers !== false ? (
+          <>
+            <OfferBadges lang={lang} />
+            {rateMentions < 2 ? (
+              <p className={`mt-4 text-lg leading-8 ${lang === "hi" ? "font-hindi" : ""}`}>{categoryOfferLine(lang)}</p>
+            ) : null}
+          </>
         ) : null}
         {page.enquiryName ? (
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

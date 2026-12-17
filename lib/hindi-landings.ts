@@ -105,6 +105,7 @@ const coreHindiLandings: Record<string, Landing> = {
       { href: "/hi/kisan-torch-damoh", label: "दमोह में किसान टॉर्च" },
       { href: "/product/globeam-noori-kisan-solar-torch", label: "ग्लोबीम नूरी किसान सोलर टॉर्च" },
       { href: "/hi/jhatka-machine-damoh", label: "दमोह में झटका मशीन" },
+      { href: "/hi/frp-fencing-rods-damoh", label: "दमोह में खेत की बाड़ के लिए FRP स्टिक" },
       { href: "/kisan-agri-damoh", label: "This page in English" },
     ],
     faqs: [

@@ -694,6 +694,7 @@ export const localSeoPages: Record<string, Landing> = {
     links: [
       { href: "/kisan-agri-damoh", label: "Kisan pumps and motors in Damoh" },
       { href: "/kisan-torch-damoh", label: "Best kisan torch in Damoh" },
+      { href: "/frp-fencing-rods-damoh", label: "FRP fencing rods and size enquiries" },
       { href: "/solar-damoh", label: "Solar panels and solar lights in Damoh" },
       { href: "/repair-damoh", label: "On-the-spot repair in Damoh" },
       { href: "/hi/jhatka-machine-damoh", label: "यह पेज हिन्दी में" },
@@ -725,6 +726,44 @@ export const localSeoPages: Record<string, Landing> = {
         answer:
           "The counter explains earthing, the live wire and insulators. A field visit is arranged only after you ask and the charge is confirmed. For repair, bring the energizer to the Ghanta Ghar shop.",
       },
+    ],
+  },
+  "frp-fencing-rods-damoh": {
+    slug: "frp-fencing-rods-damoh",
+    path: "/frp-fencing-rods-damoh",
+    title: "FRP Fencing Rods in Damoh | Juneja Trading Corporation",
+    description:
+      "Ask Juneja Trading Corporation near Ghanta Ghar, Damoh, about FRP sticks for farm fencing. Call ahead to confirm available sizes and quantities.",
+    h1: "FRP fencing rods in Damoh",
+    hindi: "खेत की बाड़ के लिए FRP स्टिक — घंटा घर, दमोह।",
+    intro:
+      "Juneja Trading Corporation sells FRP sticks for farm fencing used with a jhatka machine. Visit Shop No. 6, Azad Market, near Ghanta Ghar in Damoh.",
+    showOffers: false,
+    image: {
+      src: "/real/frp-fencing-rods-damoh.webp",
+      width: 1280,
+      height: 960,
+      alt: "Bundles of FRP rods for farm fencing",
+    },
+    sections: [
+      {
+        heading: "Check rod sizes and quantities before visiting",
+        paragraphs: [
+          "Call ahead with the length, diameter and number of rods you need so the shop can check availability before you travel.",
+        ],
+        showVisitActions: true,
+      },
+    ],
+    faqs: [
+      {
+        question: "What does FRP mean?",
+        answer: "FRP stands for fibre-reinforced plastic. These rods are used for farm fencing with a jhatka machine.",
+      },
+    ],
+    links: [
+      { href: "/jhatka-machine-damoh", label: "Jhatka machines in Damoh" },
+      { href: "/kisan-agri-damoh", label: "Farm equipment in Damoh" },
+      { href: "/hi/frp-fencing-rods-damoh", label: "यह पेज हिन्दी में" },
     ],
   },
   "sasta-speaker-damoh": {

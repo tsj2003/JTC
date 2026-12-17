@@ -43,6 +43,7 @@ export type Landing = {
   hindi: string;
   intro?: string;
   showEmi?: boolean;
+  showOffers?: boolean;
   lang?: "en" | "hi";
   sections: LandingSection[];
   faqs: LandingFaq[];
@@ -149,6 +150,7 @@ const coreLandings: Record<string, Landing> = {
       { href: "/kisan-torch-damoh", label: "Best kisan torch in Damoh" },
       { href: "/product/globeam-noori-kisan-solar-torch", label: "Globeam Noori kisan solar torch" },
       { href: "/jhatka-machine-damoh", label: "Jhatka machine in Damoh" },
+      { href: "/frp-fencing-rods-damoh", label: "FRP fencing rods in Damoh" },
       { href: "/hi/kisan-agri-damoh", label: "यह पेज हिन्दी में" },
     ],
     faqs: [
