@@ -5,6 +5,8 @@ import { withOfferMeta } from "@/lib/offer-copy";
 import { withShopImage } from "@/lib/shop-photos";
 
 export type LandingSection = {
+  id?: string;
+  showVisitActions?: boolean;
   heading: string;
   paragraphs?: string[];
   items?: string[];

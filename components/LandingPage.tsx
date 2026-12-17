@@ -254,7 +254,11 @@ const LandingPage = ({ page }: { page: Landing }) => {
           </section>
         ) : null}
         {page.sections.map((section) => (
-          <section key={section.heading} className="mt-10 first:mt-0">
+          <section
+            key={section.id ?? section.heading}
+            id={section.id}
+            className={`mt-10 first:mt-0${section.id ? " scroll-mt-24" : ""}`}
+          >
             <h2 className="font-display text-4xl text-brand-ink">{section.heading}</h2>
             {section.paragraphs?.map((paragraph) => (
               <p key={paragraph} className="mt-4 text-lg leading-8 text-brand-soot">

@@ -108,6 +108,7 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
 
   const imageAlt = product.imageAlt || `${product.title}, Damoh`;
   const price = publishedPrice(product);
+  const showSoundDemo = product.categoryId === "sound-pa" || product.categoryId === "sound-speakers";
 
   return (
     <div className="bg-white">
@@ -179,6 +180,22 @@ const SingleProductPage = async ({ params }: SingleProductPageProps) => {
                 {brand.whatsappEnquiryLabel} {brand.phone2}
               </a>
             </div>
+            {showSoundDemo ? (
+              <div className="space-y-2">
+                <p className="text-brand-soot">
+                  <a href={brand.phoneHref} className="font-semibold text-brand-copper hover:underline">
+                    Call ahead
+                  </a>{" "}
+                  to ask about an in-store demo at our Damoh shop.
+                </p>
+                <a
+                  href={brand.directionsUrl}
+                  className="inline-flex min-h-12 w-full items-center justify-center border border-brand-ink px-5 py-3 text-sm font-bold text-brand-ink hover:bg-brand-ink hover:text-white sm:w-auto"
+                >
+                  Get directions
+                </a>
+              </div>
+            ) : null}
             <p className="text-brand-copper font-semibold">{brand.finance}</p>
             <EmiBadge />
             <StockAvailabillity stock={94} inStock={product?.inStock} />

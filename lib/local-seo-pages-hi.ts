@@ -274,6 +274,14 @@ export const localSeoPagesHi: Record<string, Landing> = {
         ],
       },
       {
+        id: "ahuja-pa-driver-units",
+        showVisitActions: true,
+        heading: "Ahuja AU-60 और AU-40XT हॉर्न ड्राइवर यूनिट",
+        paragraphs: [
+          "AU-60 ड्राइवर 60 W RMS और 16 Ω का है। AU-40XT ड्राइवर 40 W RMS का है और 100 V लाइन सिस्टम के लिए है। सही यूनिट चुनने के लिए पुराना ड्राइवर या उसके लेबल की फोटो और ऐम्प्लिफायर के आउटपुट लेबल की फोटो लाएँ। आने से पहले कॉल करके उपलब्धता पूछ लें।",
+        ],
+      },
+      {
         heading: "इलाका",
         paragraphs: [
           "दुकान दमोह, हट्टा, पथरिया, तेंदूखेड़ा, जबेरा और बटियागढ़ की सेवा घंटा घर से करती है। 1960 से खुली है, सोमवार से रविवार सुबह 10 बजे से रात 10 बजे तक। Bajaj Finance EMI available। EMI subject to Bajaj Finance eligibility and terms।",
@@ -646,6 +654,14 @@ export const localSeoPagesHi: Record<string, Landing> = {
         paragraphs: [
           "SoRoo K1 का दाम ₹699 है और MRP भी ₹699 है। Yoroto YO-J15 का दाम ₹1,700 है। दोनों Bluetooth speaker Damoh काउंटर पर सुन सकते हैं। Zebronics ZEB-BT2750RUF 4.1 होम थिएटर का दाम इस पेज पर नहीं छपा। Call for today's price।",
           "low price speaker Damoh खोजने वाले अक्सर छोटे ब्लूटूथ स्पीकर और बड़े होम थिएटर को एक साथ पूछते हैं। छपा हुआ best price in Damoh SoRoo का ₹699 है। बड़ा सेट होम थिएटर वाले पेज पर है, उसका दाम काउंटर बताता है। ईमेल tarandeepjuneja11@gmail.com।",
+        ],
+      },
+      {
+        id: "vintox-rocker",
+        showVisitActions: true,
+        heading: "Vintox Rocker टावर स्पीकर",
+        paragraphs: [
+          "इस टावर स्पीकर में USB से सीधे ऑडियो चला सकते हैं। आने से पहले कॉल करके उपलब्धता और दुकान पर डेमो के बारे में पूछें।",
         ],
       },
     ],

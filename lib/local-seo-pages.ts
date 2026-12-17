@@ -304,6 +304,14 @@ export const localSeoPages: Record<string, Landing> = {
         ],
       },
       {
+        id: "ahuja-pa-driver-units",
+        showVisitActions: true,
+        heading: "Ahuja AU-60 and AU-40XT horn driver units",
+        paragraphs: [
+          "The AU-60 is a 60 W RMS, 16 Ω driver. The AU-40XT is a 40 W RMS driver for a 100 V line system. Bring the old driver or photos of its label and your amplifier’s output label so we can check compatibility. Call ahead to ask about availability.",
+        ],
+      },
+      {
         heading: "Service area",
         paragraphs: [
           "The shop serves Damoh, Hatta, Pathariya, Tendukheda, Jabera and Batiyagarh from Ghanta Ghar. It has been open since 1960, Monday to Sunday, 10:00 AM to 10:00 PM. Bajaj Finance EMI available. EMI subject to Bajaj Finance eligibility and terms.",
@@ -770,6 +778,14 @@ export const localSeoPages: Record<string, Landing> = {
         paragraphs: [
           "A Bluetooth speaker Damoh buyer usually wants something that plays from a phone and still has a wired input. The SoRoo K1 and the Yoroto YO-J15 both do that. SoRoo is the low price speaker Damoh page can print at ₹699, and that figure is also the MRP. Yoroto YO-J15 is ₹1,700, still under ₹2,000, with a ring light, TWS and a wireless mic. Those are the only two speaker prices this shop publishes.",
           "The Zebronics ZEB-BT2750RUF 4.1 is the home-theatre set on the same counter: satellites, a subwoofer, Bluetooth, USB, FM and a remote. It is call for today's price. Do not treat a missing figure as ₹0. Ask on the phone.",
+        ],
+      },
+      {
+        id: "vintox-rocker",
+        showVisitActions: true,
+        heading: "Vintox Rocker tower speaker",
+        paragraphs: [
+          "This tower speaker plays music directly from USB. Call ahead to ask about availability and an in-store demo.",
         ],
       },
       {
